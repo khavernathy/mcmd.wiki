@@ -21,8 +21,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `com_option [on|off]` | Enables on-the-fly center-of-mass calculation which adds a `COM` atom to the output files in each frame. Default off.|
 | `pdb_long [on|off]` | Enables long (%8.6f instead of %8.3f) output for greater precision on atom coordinates. Do NOT enable if you plan to view .pdb output in VMD. Default `off`.|
 | `dist_within [on|off]` | Enables on-the-fly counter of atoms within a specified radius from the origin at each corrtime. Default `off`. |
-| `dist_within_target [string] | Takes the (PDB input label) name of the atom to calculate for `dist_within`. |
-| `dist_within_radius [double] | Takes the radius from the origin in which to count occurrences of selected atom. |
+| `dist_within_target [string]` | Takes the (PDB input label) name of the atom to calculate for `dist_within`. |
+| `dist_within_radius [double]` | Takes the radius from the origin in which to count occurrences of selected atom. |
 | `auto_center [on|off]` | Enables automatic centering of all atoms to the origin before beginning simulation. Important to make sure atoms fit in periodic box. Default `on`. |
 | `temperature [double]` | Temperature in K |
 | `pressure [double]` | Pressure in atm|
