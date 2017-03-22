@@ -7,7 +7,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `mode [mc | md]` | mc for Monte Carlo; md for Molecular Dynamics. NO DEFAULT. |
 | `checkpoints_option [on | off]` | Displays checkpoints from code with relevant timing info (for debugging). Default `off`. |
 | `ensemble [nve | nvt | npt | uvt]` | Thermodynamic ensemble. Note Molecular Dynamics only supports `nvt`. NO DEFAULT. |
-| `input_atoms [string]` | Takes the filename of input atoms. This is optional ONLY for Monte Carlo when `sorbate_name` is also supplied. |
+| `input_atoms [string]` | Takes the filename of input atoms. Must be .pdb format, like example files. This is optional ONLY for Monte Carlo when `sorbate_name` is also supplied. |
 | `output_traj [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. Default `traj.xyz`. |
 | `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. Default `traj.pdb`. |
 | `draw_box_option [on|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. Default `on`.|
@@ -26,7 +26,14 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `auto_center [on|off]` | Enables automatic centering of all atoms to the origin before beginning simulation. Important to make sure atoms fit in periodic box. Default `on`. |
 | `temperature [double]` | Temperature in K |
 | `pressure [double]` | Pressure in atm|
-
+| `sig_override [string] [double]` | Manually changes the LJ sigma parameter for atoms by name. For multiple, issue this command in multiple lines.|
+| `eps_override [string] [double]` | Does likewise for LJ epsilon parameter.|
+| `radial_dist [on|off]` | Enables radial-distribution calculation, which updates every corrtime. Default `off`.|
+| `radial_bin_size [double]` | Specifies the bin size for g(r) in A. Default `0.1`.|
+| `radial_max_dist [double]` | Sets the cutoff for relevant g(r) distance calculations between atoms. Default `10.0`.|
+| `radial_centroid [string]` | Supplies name of atom to calculate as the the center of g(r) interactions.|
+| `radial_counterpart [string]` | Supplies the other atom to calculate distance from `radial_centroid`. |
+| `radial_file [string]` | Specifies name of output file for g(r). Default `radial_distribution.dat`. Supplies bin-counts as a function of distance. |
 
 
 ## Monte Carlo ONLY
@@ -52,3 +59,4 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `md_dt [double]` | The actual time step used for Molecular Dynamics, in fs. Default `0.1`.|
 | `md_ft [double]` | The time (in fs) to stop the simulation. Default `10000`.|
 | `md_mode [molecular|atomic]` | MD mode. `molecular` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. Default `molecular`.|
+| `md_rotations [on|off]` | Enables molecular rotations in MD. Default `on`.|
