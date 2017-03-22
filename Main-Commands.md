@@ -26,13 +26,14 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `auto_center [on|off]` | Enables automatic centering of all atoms to the origin before beginning simulation. Important to make sure atoms fit in periodic box. Default `on`. |
 | `temperature [double]` | Temperature in K |
 | `pressure [double]` | Pressure in atm|
-| `finalstep [int]` | Specifies the last step to calculate.|
+
 
 
 ## Monte Carlo ONLY
 | **Command**                                    | **Description**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `mc_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `1000`.|
+| `finalstep [int]` | Specifies the last step to calculate.|
 | `rotate_option [on|off]` | Enables rigid-body molecular rotations for movable molecules. Default on. |
 | `volume_change [double]` | A factor that is used to change the volume in NPT MC simulations. Default `2.5` -- Frenkel's value.|
 | `vcp_factor [double]` | A factor used to calculate the probability of doing a volume change in NPT. Default `1.0` -- Frenkel's value.|
@@ -40,9 +41,14 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `insert_factor [double]` | A factor as the probability of doing an insert/delete move in uVT MC simluations. Default `0.5`.
 | `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. Default `360.0`.|
 | `mc_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
+| `total_energy [double]` | Potential energy in K as fixed value for NVE simulations. (Should usually be negative!). NO DEFAULT.|
 
 ## Molecular Dynamics ONLY
 | **Command**                                    | **Description**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `50`.|
 | `md_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
+| `md_init_vel [double]` | User defined initial velocities for movable molecules. Will randomize directions based on this magnitude in A/fs. If this is not supplied, initial velocities will be determined by Boltzmann velocity from temperature. |
+| `md_dt [double]` | The actual time step used for Molecular Dynamics, in fs. Default `0.1`.|
+| `md_ft [double]` | The time (in fs) to stop the simulation. Default `10000`.|
+| `md_mode [molecular|atomic]` | MD mode. `molecular` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. Default `molecular`.|
