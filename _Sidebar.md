@@ -1,35 +1,35 @@
 ## Home
 
-[Home](https://github.com/mpmccode/mpmc/wiki)
+[Home](https://github.com/khavernathy/mcmd/wiki)
 
 ## Commands
 
-[Main / Ensembles](https://github.com/mpmccode/mpmc/wiki/Main-Commands)
+[Main / Ensembles](https://github.com/khavernathy/mcmd/wiki/Main-Commands)
 
-[Quantum Rotation](https://github.com/mpmccode/mpmc/wiki/Quantum-Rotation-Options)
+[Quantum Rotation](https://github.com/khavernathy/mcmd/wiki/Quantum-Rotation-Options)
 
-[Surface Options](https://github.com/mpmccode/mpmc/wiki/Surf-Options)
+[Surface Options](https://github.com/khavernathy/mcmd/wiki/Surf-Options)
 
-[Surface Fitting](https://github.com/mpmccode/mpmc/wiki/Surface-Fit-Options)
+[Surface Fitting](https://github.com/khavernathy/mcmd/wiki/Surface-Fit-Options)
 
-[Input / Output](https://github.com/mpmccode/mpmc/wiki/Input-Output-Options)
+[Input / Output](https://github.com/khavernathy/mcmd/wiki/Input-Output-Options)
 
-[Potential options](https://github.com/mpmccode/mpmc/wiki/Potential-Options)
+[Potential options](https://github.com/khavernathy/mcmd/wiki/Potential-Options)
 
-[Annealing / Tempering](https://github.com/mpmccode/mpmc/wiki/Tempering-Annealing-Options)
+[Annealing / Tempering](https://github.com/khavernathy/mcmd/wiki/Tempering-Annealing-Options)
 
-[External Tools](https://github.com/mpmccode/mpmc/wiki/External-Tools)
+[External Tools](https://github.com/khavernathy/mcmd/wiki/External-Tools)
 
 ## Models
 
-[Hydrogen](https://github.com/mpmccode/mpmc/wiki/Hydrogen)
+[Hydrogen](https://github.com/khavernathy/mcmd/wiki/Hydrogen)
 
-[Methane](https://github.com/mpmccode/mpmc/wiki/Methane)
+[Methane](https://github.com/khavernathy/mcmd/wiki/Methane)
 
-[Carbon Dioxide](https://github.com/mpmccode/mpmc/wiki/Carbon-Dioxide)
+[Carbon Dioxide](https://github.com/khavernathy/mcmd/wiki/Carbon-Dioxide)
 
-[Nitrogen](https://github.com/mpmccode/mpmc/wiki/Nitrogen)
+[Nitrogen](https://github.com/khavernathy/mcmd/wiki/Nitrogen)
 
-[Water](https://github.com/mpmccode/mpmc/wiki/Water)
+[Water](https://github.com/khavernathy/mcmd/wiki/Water)
 
-[Noble Gases](https://github.com/mpmccode/mpmc/wiki/Noble-Gases)
+[Noble Gases](https://github.com/khavernathy/mcmd/wiki/Noble-Gases)
