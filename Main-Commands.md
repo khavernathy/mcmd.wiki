@@ -19,10 +19,26 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `sorbate_name` [string] | Allows user-selected sorbate model for Monte Carlo (you need not include the sorbate in the `input_atoms` file if this is used).|
 | `pdb_traj_option [on|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. Default on.|
 | `com_option [on|off]` | Enables on-the-fly center-of-mass calculation which adds a `COM` atom to the output files in each frame. Default off.|
-| `pdb_long` [on|off]` | Enables long (%8.6f instead of %8.3f) output for greater precision on atom coordinates. Do NOT enable if you plan to view .pdb output in VMD. Default `off`.|
+| `pdb_long [on|off]` | Enables long (%8.6f instead of %8.3f) output for greater precision on atom coordinates. Do NOT enable if you plan to view .pdb output in VMD. Default `off`.|
+| `dist_within [on|off]` | Enables on-the-fly counter of atoms within a specified radius from the origin at each corrtime. Default `off`. |
+| `dist_within_target [string] | Takes the (PDB input label) name of the atom to calculate for `dist_within`. |
+| `dist_within_radius [double] | Takes the radius from the origin in which to count occurrences of selected atom. |
+| `auto_center [on|off]` | Enables automatic centering of all atoms to the origin before beginning simulation. Important to make sure atoms fit in periodic box. Default `on`. |
+| `temperature [double]` | Temperature in K |
+| `pressure [double]` | Pressure in atm|
+| `finalstep [int]` | Specifies the last step to calculate.|
+
 
 ## Monte Carlo ONLY
+| `mc_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `1000`.|
 | `rotate_option [on|off]` | Enables rigid-body molecular rotations for movable molecules. Default on. |
+| `volume_change [double]` | A factor that is used to change the volume in NPT MC simulations. Default `2.5` -- Frenkel's value.|
+| `vcp_factor [double]` | A factor used to calculate the probability of doing a volume change in NPT. Default `1.0` -- Frenkel's value.|
+| `displace_factor [double]` | A factor used to calculate random translations of molecules in MC simulations. Default `2.5`.|
+| `insert_factor [double]` | A factor as the probability of doing an insert/delete move in uVT MC simluations. Default `0.5`.
+| `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. Default `360.0`.|
+| `mc_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
 
 ## Molecular Dynamics ONLY
-
+| `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `50`.|
+| `md_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
