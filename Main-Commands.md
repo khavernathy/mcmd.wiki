@@ -30,6 +30,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 
 
 ## Monte Carlo ONLY
+| **Command**                                    | **Description**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `mc_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `1000`.|
 | `rotate_option [on|off]` | Enables rigid-body molecular rotations for movable molecules. Default on. |
 | `volume_change [double]` | A factor that is used to change the volume in NPT MC simulations. Default `2.5` -- Frenkel's value.|
@@ -40,5 +42,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `mc_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
 
 ## Molecular Dynamics ONLY
+| **Command**                                    | **Description**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `50`.|
 | `md_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
