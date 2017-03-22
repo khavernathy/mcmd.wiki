@@ -1,0 +1,29 @@
+mcmd has built-in gas-molecule models for easy simulations of different sorbates.
+
+All of the models can be found in <a href="https://github.com/khavernathy/mcmd/blob/master/src/system_functions.cpp">the source code</a>, starting at line ~357.
+
+They're used just like this (in your input file): <br />
+`sorbate_name h2_buch`
+
+| **Model**                                    | **Description**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| h2_buch | The Buch model for hydrogen. It's single-site; super basic. Repulsion-dispersion parameters only. |
+| h2_dl | The Darkrim-Levesque model for hydrogen. Includes electrostatics. |
+| h2_bss | The Belof/Stern/Space model for hydrogen. Includes electrostatics. |
+| h2_bssp | The Belof/Stern/Space polarizable model for hydrogen. Includes a polarization paramter. |
+| co2_phast | A carbon-dioxide model developed by Cioce et al. Includes electrostatics. |
+| co2_phast* | Same but with polarization. |
+| co2_trappe | The TraPPE model for CO2. No polarization. |
+| n2_mcquarrie | Old McQuarrie's single-site RD-only nitrogen model. |
+| ch4_trappe | The TraPPE model for methane. Single site. |
+| ch4_9site | Our methane model. |
+| ch4_9site* | Our polarizable methane model. |
+| c2h2 | Our acetylene model. |
+| c2h2* | Same, polarizable. |
+| c2h4 | Our ethylene model. |
+| c2h4* | Same, polarizable. |
+| c2h6 | Our ethane model. |
+| c2h6* | Same, polarizable. |
+| h2o | The TIP3P water model. |
+| ch3oh | My methanol model. |
+| c2h5oh | My ethanol model. |
