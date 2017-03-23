@@ -6,12 +6,10 @@ This is a Monte Carlo / Molecular Dynamics Simulation software, mostly suited fo
 Adam Hogan, Dr. Tony Pham, Dr. Brian Space, Katherine Forrest, Brant Tudor and others.
 
 MC Currently fully supporting NPT, NVT, NVE, uVT ensembles. 
-
 MD supporting NVT. 
 
 POLARIZATION IS NOT WORKING so avoid using 
 `potential_form ljespolar`, for now.
-
 
 PRE-COMPILED EXECUTABLE WORKS WITH THE FOLLOWING COMPILERS: <br />
 -> gcc compiler 6.2.0 (circe) <br />
