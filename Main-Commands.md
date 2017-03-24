@@ -48,7 +48,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. Default `360.0`.|
 | `mc_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
 | `total_energy [double]` | Potential energy in K as fixed value for NVE simulations. (Should usually be negative!). NO DEFAULT.|
-| `sorbate_name [string]` | Allows user-selected sorbate model for Monte Carlo (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used).|
+| `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models for Monte Carlo (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used).|
+| `sorbate_fugacities [double] [double] [double...]` | Partial pressures of sorbates, e.g. `10 10` would yield a total pressure of 20atm from both gases.|
 
 ## Molecular Dynamics ONLY
 | **Command**                                    | **Description**                                                                                   |
