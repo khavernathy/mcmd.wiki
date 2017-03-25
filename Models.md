@@ -5,6 +5,10 @@ All of the models can be found in <a href="https://github.com/khavernathy/mcmd/b
 They're used just like this (in your input file): <br />
 `sorbate_name h2_buch`
 
+Or, for multi-sorbate simulation: <br />
+`sorbate_name h2_bss co2_phast ch4_9site water`
+`sorbate_fugacities 0.7 0.3 1.0 2.5`
+
 | **Model**                                    | **Description**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | h2_buch | The Buch model for hydrogen. It's single-site; super basic. Repulsion-dispersion parameters only. |
