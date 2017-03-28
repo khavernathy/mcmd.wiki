@@ -50,6 +50,9 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `total_energy [double]` | Potential energy in K as fixed value for NVE simulations. (Should usually be negative!). NO DEFAULT.|
 | `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models for Monte Carlo (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used.|
 | `sorbate_fugacities [double] [double] [double...]` | Partial pressures of sorbates, e.g. `10 10` would yield a total pressure of 20atm from both gases.|
+| `simulated_annealing [on|off]` | Option for simulated annealing. Default `off`.|
+| `simulated_annealing_schedule [double]` | A factor for decreasing temperature in S.A. Default `0.9999`.|
+| `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. Default `0.0` K|
 
 ## Molecular Dynamics ONLY
 | **Command**                                    | **Description**                                                                                   |
