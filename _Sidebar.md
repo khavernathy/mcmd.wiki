@@ -2,6 +2,8 @@
 
 [Home](https://github.com/khavernathy/mcmd/wiki)
 
+[Readme](https://github.com/khavernathy/mcmd/blob/master/README.md)
+
 [Commands](https://github.com/khavernathy/mcmd/wiki/Main-Commands)
 
 [Models](https://github.com/khavernathy/mcmd/wiki/Models)
