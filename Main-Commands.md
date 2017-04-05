@@ -6,7 +6,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `jobname [string]` | The job's name. Default `default_jobname` |
 | `mode [mc \| md]` | mc for Monte Carlo; md for Molecular Dynamics. NO DEFAULT. |
 | `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). Default `off`. |
-| `ensemble [nve|nvt|npt|uvt]` | Thermodynamic ensemble. Note Molecular Dynamics only supports `nvt`. NO DEFAULT. |
+| `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. Note Molecular Dynamics only supports `nvt`. NO DEFAULT. |
 | `input_atoms [string]` | Takes the filename of input atoms. Must be .pdb format, like example files. This is optional ONLY for Monte Carlo when `sorbate_name` is also supplied. |
 | `output_traj [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. Default `traj.xyz`. |
 | `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. Default `traj.pdb`. |
@@ -43,17 +43,17 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `mc_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `1000`.|
 | `finalstep [int]` | Specifies the last step to calculate.|
-| `rotate_option [on|off]` | Enables rigid-body molecular rotations for movable molecules. Default on. |
+| `rotate_option [on\|off]` | Enables rigid-body molecular rotations for movable molecules. Default on. |
 | `volume_change [double]` | A factor that is used to change the volume in NPT MC simulations. Default `2.5` -- Frenkel's value.|
 | `vcp_factor [double]` | A factor used to calculate the probability of doing a volume change in NPT. Default `1.0` -- Frenkel's value.|
 | `displace_factor [double]` | A factor used to calculate random translations of molecules in MC simulations. Default `2.5`.|
 | `insert_factor [double]` | A factor as the probability of doing an insert/delete move in uVT MC simluations. Default `0.5`.
 | `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. Default `360.0`.|
-| `mc_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
+| `mc_pbc [on\|off]` | Enables periodic-boundary conditions. Default `on`.|
 | `total_energy [double]` | Potential energy in K as fixed value for NVE simulations. (Should usually be negative!). NO DEFAULT.|
 | `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models for Monte Carlo (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used.|
 | `sorbate_fugacities [double] [double] [double...]` | Partial pressures of sorbates, e.g. `10 10` would yield a total pressure of 20atm from both gases.|
-| `simulated_annealing [on|off]` | Option for simulated annealing. Default `off`.|
+| `simulated_annealing [on\|off]` | Option for simulated annealing. Default `off`.|
 | `simulated_annealing_schedule [double]` | A factor for decreasing temperature in S.A. Default `0.9999`.|
 | `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. Default `0.0` K|
 
@@ -61,9 +61,9 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | **Command**                                    | **Description**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `50`.|
-| `md_pbc [on|off]` | Enables periodic-boundary conditions. Default `on`.|
+| `md_pbc [on\|off]` | Enables periodic-boundary conditions. Default `on`.|
 | `md_init_vel [double]` | User defined initial velocities for movable molecules. Will randomize directions based on this magnitude in A/fs. If this is not supplied, initial velocities will be determined by Boltzmann velocity from temperature. |
 | `md_dt [double]` | The actual time step used for Molecular Dynamics, in fs. Default `0.1`.|
 | `md_ft [double]` | The time (in fs) to stop the simulation. Default `10000`.|
-| `md_mode [molecular|atomic]` | MD mode. `molecular` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. Default `molecular`.|
-| `md_rotations [on|off]` | Enables molecular rotations in MD. Default `on`.|
+| `md_mode [molecular\|atomic]` | MD mode. `molecular` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. Default `molecular`.|
+| `md_rotations [on\|off]` | Enables molecular rotations in MD. Default `on`.|
