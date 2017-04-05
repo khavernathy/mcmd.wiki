@@ -4,7 +4,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | **Command**                                    | **Description**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `jobname [string]` | The job's name. Default `default_jobname` |
-| `mode [mc | md]` | mc for Monte Carlo; md for Molecular Dynamics. NO DEFAULT. |
+| `mode [mc || md]` | mc for Monte Carlo; md for Molecular Dynamics. NO DEFAULT. |
 | `checkpoints_option [on | off]` | Displays checkpoints from code with relevant timing info (for debugging). Default `off`. |
 | `ensemble [nve|nvt|npt|uvt]` | Thermodynamic ensemble. Note Molecular Dynamics only supports `nvt`. NO DEFAULT. |
 | `input_atoms [string]` | Takes the filename of input atoms. Must be .pdb format, like example files. This is optional ONLY for Monte Carlo when `sorbate_name` is also supplied. |
