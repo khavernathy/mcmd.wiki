@@ -33,6 +33,9 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `radial_centroid [string]` | Supplies name of atom to calculate as the the center of g(r) interactions.|
 | `radial_counterpart [string]` | Supplies the other atom to calculate distance from `radial_centroid`. |
 | `radial_file [string]` | Specifies name of output file for g(r). Default `radial_distribution.dat`. Supplies bin-counts as a function of distance. |
+| `histogram [on|off]` | Option for histogram output (which can be viewed in VMD). Default `on`. |
+| `histogram_output [string]` | Filename for histogram output.  Default `histogram.dx` |
+| `histogram_resolution [double]` | Resolution of histogram bins. Default `0.7` Angstroms. |
 
 
 ## Monte Carlo ONLY
