@@ -6,5 +6,5 @@
 
 [Commands](https://github.com/khavernathy/mcmd/wiki/Main-Commands)
 
-[Models](https://github.com/khavernathy/mcmd/wiki/Models)
+[Built-in Models](https://github.com/khavernathy/mcmd/wiki/Models)
 
