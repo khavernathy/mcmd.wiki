@@ -14,8 +14,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `restart_pdb [string]` | Filename for the restart `input_atoms` file generated at each corrtime. Default `restart.pdb`. |
 | `thermo_output [string]` | Takes the filename in which to write thermodynamic data at each corrtime: energy, temperature, pressure, etc. Default `thermo.dat` |
 | `potential_form [lj\|ljes\|ljespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy|
-| `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. Turn off if your system is not periodic. Default `on`.|
-| `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy/force. Turn off if your system is not periodic. Default `on`.|
+| `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. Default `on`.|
+| `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy/force. Default `on`.|
 | `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. Default on.|
 | `com_option [on\|off]` | Enables on-the-fly center-of-mass calculation which adds a `COM` atom to the output files in each frame. Default off.|
 | `pdb_long [on\|off]` | Enables long (%8.6f instead of %8.3f) output for greater precision on atom coordinates. Do NOT enable if you plan to view .pdb output in VMD. Default `off`.|
