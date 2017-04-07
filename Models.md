@@ -18,6 +18,7 @@ Or, for multi-sorbate simulation: <br />
 | co2_phast | A carbon-dioxide model developed by Cioce et al. Includes electrostatics. |
 | co2_phast* | Same but with polarization. |
 | co2_trappe | The TraPPE model for CO2. No polarization. |
+| co2_becker | A polarizable CO2 model built off of TraPPE, 2017. |
 | n2_mcquarrie | Old McQuarrie's single-site RD-only nitrogen model. |
 | ch4_trappe | The TraPPE model for methane. Single site. |
 | ch4_9site | Our methane model. |
