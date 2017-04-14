@@ -23,14 +23,14 @@ Or, for multi-sorbate simulation: <br />
 | ch4_trappe | The TraPPE model for methane. Single site. |
 | ch4_9site | Our methane model, by Cioce et al., with ES |
 | ch4_9site* | Our polarizable methane model, by Cioce et al. |
-| c2h2 | Our acetylene model. |
+| c2h2 | Our acetylene model, Hogan et al. |
 | c2h2* | Same, polarizable. |
-| c2h4 | Our ethylene model. |
+| c2h4 | Our ethylene model, Hogan et al. |
 | c2h4* | Same, polarizable. |
 | c2h4_trappe | TraPPE model for ethylene (RD only) |
-| c2h6 | Our ethane model. |
+| c2h6 | Our ethane model, Hogan et al. |
 | c2h6* | Same, polarizable. |
 | c2h6_trappe | TraPPE model for ethane (RD only) |
 | h2o | The TIP3P water model. |
-| ch3oh | My methanol model. |
-| c2h5oh | My ethanol model. |
+| ch3oh | Franz methanol model. |
+| c2h5oh | Franz ethanol model. |
