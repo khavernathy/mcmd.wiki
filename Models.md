@@ -27,8 +27,10 @@ Or, for multi-sorbate simulation: <br />
 | c2h2* | Same, polarizable. |
 | c2h4 | Our ethylene model. |
 | c2h4* | Same, polarizable. |
+| c2h4_trappe | TraPPE model for ethylene (RD only) |
 | c2h6 | Our ethane model. |
 | c2h6* | Same, polarizable. |
+| c2h6_trappe | TraPPE model for ethane (RD only) |
 | h2o | The TIP3P water model. |
 | ch3oh | My methanol model. |
 | c2h5oh | My ethanol model. |
