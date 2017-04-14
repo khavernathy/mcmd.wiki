@@ -19,10 +19,10 @@ Or, for multi-sorbate simulation: <br />
 | co2_phast* | Same but with polarization. |
 | co2_trappe | The TraPPE model for CO2. No polarization. |
 | co2_becker | A polarizable CO2 model built off of TraPPE, 2017. |
-| n2_mcquarrie | Old McQuarrie's single-site RD-only nitrogen model. |
+| n2_mcquarrie | Donald McQuarrie's single-site RD-only nitrogen model. |
 | ch4_trappe | The TraPPE model for methane. Single site. |
-| ch4_9site | Our methane model. |
-| ch4_9site* | Our polarizable methane model. |
+| ch4_9site | Our methane model, by Cioce et al., with ES |
+| ch4_9site* | Our polarizable methane model, by Cioce et al. |
 | c2h2 | Our acetylene model. |
 | c2h2* | Same, polarizable. |
 | c2h4 | Our ethylene model. |
