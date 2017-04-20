@@ -36,6 +36,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `histogram [on\|off]` | Option for histogram output (which can be viewed in VMD). Default `on`. |
 | `histogram_output [string]` | Filename for histogram output.  Default `histogram.dx` |
 | `histogram_resolution [double]` | Resolution of histogram bins. Default `0.7` Angstroms. |
+| `lj_uff [on\|off]` | Option to set all atoms' Lennard-Jones sigma and epsilon to UFF values (overrides other input) |
+| `vand_polar [on\|off]` | Option to set all atoms' polarizability parameters to van Duijnen values (overrides other input) | 
 
 
 ## Monte Carlo ONLY
