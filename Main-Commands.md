@@ -1,5 +1,5 @@
 All of these commands would go in the mcmd input file, which would be run by, e.g.
-`./mcmd_executable myinput.inp`
+`./mcmd myinput.inp`
 
 | **Command**                                    | **Description**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
