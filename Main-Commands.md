@@ -58,7 +58,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `simulated_annealing [on\|off]` | Option for simulated annealing. Default `off`.|
 | `simulated_annealing_schedule [double]` | A factor for decreasing temperature in S.A. Default `0.9999`.|
 | `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. Default `0.0` K|
-| `fugacity_single [string]` | Specify the molecule to calculate fugacity of at startup. Options are `h2`, `n2`, `ch4`, `co2`. No default. |
+| `fugacity_single [string]` | in uVT, specifies the molecule to calculate fugacity (from input pressure) at startup. Options are `h2`, `n2`, `ch4`, `co2`. No default. |
 
 ## Molecular Dynamics ONLY
 | **Command**                                    | **Description**                                                                                   |
