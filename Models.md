@@ -11,26 +11,44 @@ Or, for multi-sorbate simulation: <br />
 
 | **Model**                                    | **Description**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| Hydrogen | |
 | h2_buch | The Buch model for hydrogen. It's single-site; super basic. Repulsion-dispersion parameters only. |
 | h2_dl | The Darkrim-Levesque model for hydrogen. Includes electrostatics. |
 | h2_bss | The Belof/Stern/Space model for hydrogen. Includes electrostatics. |
 | h2_bssp | The Belof/Stern/Space polarizable model for hydrogen. Includes a polarization paramter. |
+| | |
+| Carbon Dioxide | |
 | co2_phast | A carbon-dioxide model developed by Cioce et al. Includes electrostatics. |
 | co2_phast* | Same but with polarization. |
 | co2_trappe | The TraPPE model for CO2. No polarization. |
 | co2_becker | A polarizable CO2 model built off of TraPPE, 2017. |
+| | |
+| Nitrogen | |
 | n2_mcquarrie | Donald McQuarrie's single-site RD-only nitrogen model. |
+| | |
+| Methane | |
 | ch4_trappe | The TraPPE model for methane. Single site. |
 | ch4_9site | Our methane model, by Cioce et al., with ES |
 | ch4_9site* | Our polarizable methane model, by Cioce et al. |
+| | |
+| Acetylene | |
 | c2h2 | Our acetylene model, Hogan et al. |
 | c2h2* | Same, polarizable. |
+| | |
+| Ethylene | |
 | c2h4 | Our ethylene model, Hogan et al. |
 | c2h4* | Same, polarizable. |
 | c2h4_trappe | TraPPE model for ethylene (RD only) |
+| | |
+| Ethane | |
 | c2h6 | Our ethane model, Hogan et al. |
 | c2h6* | Same, polarizable. |
 | c2h6_trappe | TraPPE model for ethane (RD only) |
+| | |
+| Water | |
 | h2o | The TIP3P water model. |
+| | |
+| Methanol | |
 | ch3oh | Franz methanol model. |
+| Ethanol | |
 | c2h5oh | Franz ethanol model. |
