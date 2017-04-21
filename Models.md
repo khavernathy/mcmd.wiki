@@ -28,6 +28,7 @@ Or, for multi-sorbate simulation: <br />
 | | |
 | **Nitrogen** | |
 | n2_mcquarrie | Donald McQuarrie's single-site RD-only nitrogen model. |
+| n2_trappe | The Nitrogen model from TraPPE. RD/ES only. |
 | | |
 | **Methane** | |
 | ch4_trappe | The TraPPE model for methane. Single site. |
