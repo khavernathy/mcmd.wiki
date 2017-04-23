@@ -17,7 +17,7 @@ Or, for multi-sorbate simulation: <br />
 | h2_bss | The Belof/Stern/Space model for hydrogen. Includes electrostatics. |
 | h2_bssp | The Belof/Stern/Space polarizable model for hydrogen. Includes a polarization paramter. |
 | | |
-| **Helium & Noble gases** | |
+| **Noble gases** | |
 | he | A single-site RD-only model for Helium, useful for theoretical determination of pore volume. |
 | he_hogan | RD/polar model for He |
 | ne_hogan | RD/polar model for Ne |
