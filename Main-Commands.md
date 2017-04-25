@@ -59,6 +59,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `simulated_annealing_schedule [double]` | A factor for decreasing temperature in S.A. Default `0.9999`.|
 | `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. Default `0.0` K|
 | `fugacity_single [h2\|co2\|n2\|ch4]` | in uVT, specifies the molecule to calculate fugacity (from input pressure) at startup. No default. |
+| `step_offset [int]` | An offset value for Monte Carlo steps, e.g. to pickup restarts and count where you left off. |
 
 ## Molecular Dynamics ONLY
 | **Command**                                    | **Description**                                                                                   |
