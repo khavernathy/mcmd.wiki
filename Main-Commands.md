@@ -60,6 +60,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. Default `0.0` K|
 | `fugacity_single [h2\|co2\|n2\|ch4]` | in uVT, specifies the molecule to calculate fugacity (from input pressure) at startup. No default. |
 | `step_offset [int]` | An offset value for Monte Carlo steps, e.g. to pickup restarts and count where you left off. |
+| `input_atoms_xyz [string]` | Option to use an XYZ file for input atoms. This assumes all atoms are Frozen (e.g. part of a MOF) and uses periodic-table mass, UFF LJ params, and van Duijnen polarizabilities by default. Default parameters are only read for element names that match the standard names (e.g. "Na", not "NA" or "Na1"). |
 
 ## Molecular Dynamics ONLY
 | **Command**                                    | **Description**                                                                                   |
