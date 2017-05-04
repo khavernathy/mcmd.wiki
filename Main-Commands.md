@@ -17,7 +17,9 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. Only LJ and ES are available for MD.|
 | `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. Default `on`.|
 | `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy/force. Default `on`.|
-| `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. Default on.|
+| `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. Default `on`.|
+| `big_pdb_traj [on\|off]` | Forces frozen atoms to be written in trajectory steps in PDB. Default `off`.|
+| `big_xyz_traj [on\|off]` | Forces frozen atoms to be written in trajectory steps in XYZ. Default `off`.|
 | `com_option [on\|off]` | Enables on-the-fly center-of-mass calculation which adds a `COM` atom to the output files in each frame. Default off.|
 | `pdb_long [on\|off]` | Enables long (%8.6f instead of %8.3f) output for greater precision on atom coordinates. Do NOT enable if you plan to view .pdb output in VMD. Default `off`.|
 | `dist_within [on\|off]` | Enables on-the-fly counter of atoms within a specified radius from the origin at each corrtime. Default `off`. |
