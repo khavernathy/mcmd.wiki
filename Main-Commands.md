@@ -8,7 +8,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). Default `off`. |
 | `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. Note Molecular Dynamics only supports `nvt`. NO DEFAULT. |
 | `input_atoms [string]` | Takes the filename of input atoms. Must be .pdb format, like example files. This is optional ONLY for Monte Carlo when `sorbate_name` is also supplied. |
-| `output_traj [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. Default `traj.xyz`. |
+| `output_traj_xyz [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. Default `traj.xyz`. |
 | `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. Default `traj.pdb`. |
 | `draw_box_option [on\|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. Default `on`.|
 | `restart_pdb [string]` | Filename for the restart `input_atoms` file generated at each corrtime. Default `restart.pdb`. |
