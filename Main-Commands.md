@@ -12,6 +12,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. Default `traj.pdb`. |
 | `draw_box_option [on\|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. Default `on`.|
 | `restart_pdb [string]` | Filename for the restart `input_atoms` file generated at each corrtime. Default `restart.pdb`. |
+| `xyz_traj_option [on\|off]` | Option to (also) write .xyz trajectory output. Default `off`. |
 | `thermo_output [string]` | Takes the filename in which to write thermodynamic data at each corrtime: energy, temperature, pressure, etc. Default `thermo.dat` |
 | `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. Only LJ and ES are available for MD.|
 | `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. Default `on`.|
