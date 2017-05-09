@@ -65,6 +65,7 @@ Or, for multi-sorbate simulation: <br />
 | | |
 | **Benzene** | |
 | c6h6 | TraPPE 6-site benzene model. RD-only. |
+| c6h6_9site | TraPPE 9-site benzene model. RD and electrostatics. |
 | | |
 | **Cyclohexane** | |
 | c6h12 | TraPPE 6-site cyclohexane model. RD-only. Warning: uses CCCBDB CSD/cc-pvDZ geometry (not TraPPE bond-angles). |
