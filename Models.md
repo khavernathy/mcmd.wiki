@@ -62,3 +62,6 @@ Or, for multi-sorbate simulation: <br />
 | | |
 | **Ethanol** | |
 | c2h5oh | Franz ethanol model. |
+| | |
+| **Benzene** | |
+| c6h6 | TraPPE 6-site benzene model. RD-only. |
