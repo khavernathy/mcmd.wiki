@@ -15,7 +15,7 @@ Or, for multi-sorbate simulation: <br />
 | h2_buch | The Buch model for hydrogen. It's single-site; super basic. Repulsion-dispersion parameters only. |
 | h2_dl | The Darkrim-Levesque model for hydrogen. Includes electrostatics. |
 | h2_bss | The Belof/Stern/Space model for hydrogen. Includes electrostatics. |
-| h2_bssp | The Belof/Stern/Space polarizable model for hydrogen. Includes a polarization paramter. |
+| h2_bssp | The Belof/Stern/Space polarizable model for hydrogen. Includes polarization parameters. |
 | | |
 | **Noble gases** | |
 | he | A single-site RD-only model for Helium, useful for theoretical determination of pore volume. |
