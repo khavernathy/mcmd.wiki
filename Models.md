@@ -75,3 +75,5 @@ Or, for multi-sorbate simulation: <br />
 | | |
 | **Cyclohexane** | |
 | c6h12 | TraPPE 6-site cyclohexane model. RD-only. Warning: uses CCCBDB CSD/cc-pvDZ geometry (not TraPPE bond-angles). |
+| **Octane** | |
+| octane | TraPPE 8-site C818 model. |
