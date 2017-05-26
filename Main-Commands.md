@@ -43,6 +43,10 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `lj_uff [on\|off]` | Option to set all atoms' Lennard-Jones sigma and epsilon to UFF values (overrides other input) |
 | `vand_polar [on\|off]` | Option to set all atoms' polarizability parameters to van Duijnen values (overrides other input) | 
 | `manual_cutoff [double]` | Overrides the pair-interaction spherical cutoff radius (calculated from box parameters) with user-defined value. |
+| `crystalbuild [on\|off]` | Enables the crystal builder (to build super-cells automatically). Default `off`. |
+| `crystalbuild_x [int]` | Multiplicity of crystal in x-direction (e.g. `2` will duplicate the cell in x). |
+| `crystalbuild_y [int]` | Same for y-direction. |
+| `crystalbuild_z [int]` | Same for z-direction. |
 
 
 ## Monte Carlo ONLY
