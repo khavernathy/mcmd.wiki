@@ -51,6 +51,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `atoms_per_frag [int, int, int,..]` | Sets the number of atoms that will be created within each fragment. Default `250`. You can do multiple for different fragment sizes. |
 | `frag_bondlength [double]` | Sets the initial/default bond-length (in Angstroms) for the fragment-maker. If a fragment fails to build within this constraint, it will grow the bond-length until the goal number of atoms is obtained. Default `2.1`. |
 | `scale_charges [double]` | Multiplies all frozen-atom charge parameters by this factor before running the simulation. No default (default is off). |
+| `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models for Monte Carlo (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used.|
+| `sorbate_fugacities [double] [double] [double...]` | Partial pressures of sorbates, e.g. `10 10` would yield a total pressure of 20atm from both gases.|
 
 
 ## Monte Carlo ONLY
@@ -66,8 +68,6 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. Default `360.0`.|
 | `mc_pbc [on\|off]` | Enables periodic-boundary conditions. Default `on`.|
 | `total_energy [double]` | Potential energy in K as fixed value for NVE simulations. (Should usually be negative!). NO DEFAULT.|
-| `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models for Monte Carlo (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used.|
-| `sorbate_fugacities [double] [double] [double...]` | Partial pressures of sorbates, e.g. `10 10` would yield a total pressure of 20atm from both gases.|
 | `simulated_annealing [on\|off]` | Option for simulated annealing. Default `off`.|
 | `simulated_annealing_schedule [double]` | A factor for decreasing temperature in S.A. Default `0.9999`.|
 | `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. Default `0.0` K|
