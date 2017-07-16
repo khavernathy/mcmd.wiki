@@ -62,6 +62,7 @@ Or, for multi-sorbate simulation: <br />
 | | |
 | **Water** | |
 | h2o | The TIP3P water model. |
+| tip4p | The TIP4P water model. |
 | | |
 | **Methanol** | |
 | ch3oh | Franz methanol model. |
