@@ -47,6 +47,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `crystalbuild_x [int]` | Multiplicity of crystal in x-direction (e.g. `2` will duplicate the cell in x). |
 | `crystalbuild_y [int]` | Same for y-direction. |
 | `crystalbuild_z [int]` | Same for z-direction. |
+| `crystalbuild_includemovers [on\|off]` | Option to include movable molecules when duplicating system. Default off. |
 | `makefrags [int]` | Enables the fragment-maker and creates the number of fragments specified. The function loops through unique atoms by their name (in the .pdb input) and makes fragments that bury each atom in a fractal-like pattern. |
 | `atoms_per_frag [int, int, int,..]` | Sets the number of atoms that will be created within each fragment. Default `250`. You can do multiple for different fragment sizes. |
 | `frag_bondlength [double]` | Sets the initial/default bond-length (in Angstroms) for the fragment-maker. If a fragment fails to build within this constraint, it will grow the bond-length until the goal number of atoms is obtained. Default `2.1`. |
