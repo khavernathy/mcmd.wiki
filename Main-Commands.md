@@ -54,6 +54,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `scale_charges [double]` | Multiplies all frozen-atom charge parameters by this factor before running the simulation. No default (default is off). |
 | `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models for Monte Carlo (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used.|
 | `sorbate_fugacities [double] [double] [double...]` | Partial pressures of sorbates, e.g. `10 10` would yield a total pressure of 20atm from both gases.|
+| `no_zero_option [on\|off]` | Option to disallow zero (movable) molecules in the simulation system. Default off. |
 
 
 ## Monte Carlo ONLY
