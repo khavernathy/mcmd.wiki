@@ -53,8 +53,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `atoms_per_frag [int, int, int,..]` | Sets the number of atoms that will be created within each fragment. Default `250`. You can do multiple for different fragment sizes. |
 | `frag_bondlength [double]` | Sets the initial/default bond-length (in Angstroms) for the fragment-maker. If a fragment fails to build within this constraint, it will grow the bond-length until the goal number of atoms is obtained. Default `2.1`. |
 | `scale_charges [double]` | Multiplies all frozen-atom charge parameters by this factor before running the simulation. No default (default is off). |
-| `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models for Monte Carlo (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used.|
-| `sorbate_fugacities [double] [double] [double...]` | Partial pressures of sorbates, e.g. `10 10` would yield a total pressure of 20atm from both gases.|
+| `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used in the `uVT` ensemble.|
+| `sorbate_fugacities [double] [double] [double...]` | Partial pressures (in atm, as explicit fugacities) of sorbates, e.g. `10 10` would yield a total pressure of 20 atm.|
 | `no_zero_option [on\|off]` | Option to disallow zero (movable) molecules in the simulation system. Default off. |
 
 
