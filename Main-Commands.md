@@ -18,6 +18,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. Only LJ and ES are available for MD.|
 | `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. Default `on`.|
 | `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy/force. Default `on`.|
+| `ewald_kmax [int]` | Specifies the maximum k-space vector for Ewald energy/force computation. >3 is generally good. Can be very expensive >7. Default `7`. | 
 | `polar_max_iter [int]` | Change the max number of iterations for dipole solver in polarization energy calculation. Default `4`.|
 | `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. Default `on`.|
 | `big_pdb_traj [on\|off]` | Forces frozen atoms to be written in trajectory steps in PDB. Default `off`.|
