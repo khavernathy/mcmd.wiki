@@ -57,7 +57,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used in the `uVT` ensemble.|
 | `sorbate_fugacities [double] [double] [double...]` | Partial pressures (in atm, as explicit fugacities) of sorbates, e.g. `10 10` would yield a total pressure of 20 atm.|
 | `no_zero_option [on\|off]` | Option to disallow zero (movable) molecules in the simulation system. Default off. |
-| `write_lammps [on\|off]` | Writes LAMMPS-style inputs from MCMD input at simulation start (for MD simulations). |
+| `write_lammps [on\|off]` | Writes LAMMPS-style inputs from MCMD input at simulation start (for MD simulations). Default off. |
 
 
 ## Monte Carlo ONLY
