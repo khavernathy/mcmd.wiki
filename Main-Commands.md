@@ -70,8 +70,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `rotate_option [on\|off]` | Enables rigid-body molecular rotations for movable molecules. Default on. |
 | `volume_change [double]` | A factor that is used to change the volume in NPT MC simulations. Default `2.5` -- Frenkel's value.|
 | `vcp_factor [double]` | A factor used to calculate the probability of doing a volume change in NPT. Default `1.0` -- Frenkel's value.|
-| `displace_factor [double]` | A factor used to calculate random translations of molecules in MC simulations. Default `2.5`.|
-| `insert_factor [double]` | A factor as the probability of doing an insert/delete move in uVT MC simluations. Default `0.5`.
+| `displace_factor [double]` | A factor (length in Angstroms) used to calculate random translations of molecules in MC simulations. Default `2.5`.|
+| `insert_factor [double]` | The probability of doing an insert/delete move in uVT MC simluations. Default `0.5`.
 | `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. Default `360.0`.|
 | `mc_pbc [on\|off]` | Enables periodic-boundary conditions. Default `on`.|
 | `total_energy [double]` | Potential energy in K as fixed value for NVE simulations. (Should usually be negative!). NO DEFAULT.|
