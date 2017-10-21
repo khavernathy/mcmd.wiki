@@ -95,6 +95,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `md_ft [double]` | The time (in fs) to stop the simulation. Default `10000`.|
 | `md_mode [molecular\|atomic]` | MD mode. `molecular` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. Default `molecular`.|
 | `md_rotations [on\|off]` | Enables molecular rotations in MD. Default `on`.|
+| `md_translations [on\off]` | Enables molecular translations in MD. Turning this off is useful, for example, with molecular crystal simulation. Default `on`.|
 | `cuda [on\|off]` | Enables GPU-accelerated Molecular Dynamics (by calculating forces on GPU). Only compatible with CUDA GPUs. Default `off`.|
 | `cuda_block_size [int]` | Specifies threads-per-block for CUDA parallel computation. Good values are typically multiples of the common warp size, 32. Default `256`. |
 | `md_insert_frequency [int]` | Number of steps to attempt an insert/delete in uVT MD. |
