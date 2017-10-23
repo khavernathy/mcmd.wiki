@@ -83,7 +83,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `input_atoms_xyz [string]` | Option to use an XYZ file for input atoms. This assumes all atoms are Frozen (e.g. part of a MOF) and uses periodic-table mass, UFF LJ params, and van Duijnen polarizabilities by default. Default parameters are only read for element names that match the standard names (e.g. "Na", not "NA" or "Na1"). |
 | `auto_reject_option [on\|off]` | Enables auto-reject feature which can speed up MC simulations. Default `on`. Only useful when using at least the LJ potential. |
 | `auto_reject_r [double]` | Parameter in Angstroms to auto-reject moves if a pair distance is less than this value. Default `0.76`. |
-| `bias_uptake [double] [N\|wt%\|wt%ME\|mmol/g\|mg/g\|cm^3/g]` | Sets a "goal-uptake", which is achieved in uVT single-sorbate only simulations by biasing insertions and preventing removes until the goal N is reached. Can accelerate equilibration significantly especially if a good reference value is known. After this, the system equilibrates normally.|
+| `bias_uptake [double] [N\|wt%\|wt%ME\|mmol/g\|mg/g\|cm^3/g\|g/mL\|g/cm^3]` | Sets a "goal-uptake", which is achieved in uVT single-sorbate only simulations by biasing insertions and preventing removes until the goal N is reached. Can accelerate equilibration significantly especially if a good reference value is known. After this, the system equilibrates normally.|
 
 ## Molecular Dynamics ONLY
 | **Command**                                    | **Description**                                                                                   |
