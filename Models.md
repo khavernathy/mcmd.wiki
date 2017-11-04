@@ -61,8 +61,10 @@ Or, for multi-sorbate simulation: <br />
 | c2h6_trappe | TraPPE model for ethane (RD only) |
 | | |
 | **Water** | |
-| h2o | The TIP3P water model. |
-| tip4p | The TIP4P water model. |
+| h2o_tip3p | The TIP3P water model. |
+| h2o_tip4p | The TIP4P water model. |
+| h2o_roney | Ben Roney's polarizable water model. |
+| h2o_pol3 | The Pol3 polarizable water model. |
 | | |
 | **Methanol** | |
 | ch3oh | Franz methanol model. |
