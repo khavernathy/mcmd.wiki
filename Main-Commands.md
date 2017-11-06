@@ -101,3 +101,4 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `cuda_block_size [int]` | Specifies threads-per-block for CUDA parallel computation. Good values are typically multiples of the common warp size, 32. Default `256`. |
 | `md_insert_frequency [int]` | Number of steps to attempt an insert/delete in uVT MD. |
 | `external_force [double] [double] [double]` | Applies a constant external force to all movable molecules. Expressed as a vector (x,y,z) in nanoNewtons nN. No default. `1.0` is a moderate force for atoms. |
+| `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. |
