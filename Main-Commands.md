@@ -52,38 +52,38 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `crystalbuild_y [int]` | Same for y-direction. | 1|
 | `crystalbuild_z [int]` | Same for z-direction. | 1|
 | `crystalbuild_includemovers [on\|off]` | Option to include movable molecules when duplicating system. | `off` |
-| `makefrags [int]` | Enables the fragment-maker and creates the number of fragments specified. The function loops through unique atoms by their name (in the .pdb input) and makes fragments that bury each atom in a fractal-like pattern. |
-| `atoms_per_frag [int, int, int,..]` | Sets the number of atoms that will be created within each fragment. Default `250`. You can do multiple for different fragment sizes. |
-| `frag_bondlength [double]` | Sets the initial/default bond-length (in Angstroms) for the fragment-maker. If a fragment fails to build within this constraint, it will grow the bond-length until the goal number of atoms is obtained. Default `2.1`. |
-| `scale_charges [double]` | Multiplies all frozen-atom charge parameters by this factor before running the simulation. No default (default is off). |
-| `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used in the `uVT` ensemble.|
-| `sorbate_fugacities [double] [double] [double...]` | Partial pressures (in atm, as explicit fugacities) of sorbates, e.g. `10 10` would yield a total pressure of 20 atm.|
-| `no_zero_option [on\|off]` | Option to disallow zero (movable) molecules in the simulation system. Default off. |
-| `write_lammps [on\|off]` | Writes LAMMPS-style inputs from MCMD input at simulation start (for MD simulations). Default off. |
-| `bias_uptake [double] [N \| wt% \| wt%ME \| mmol/g \| mg/g \| cm^3/g \| g/mL \| g/cm^3]` | Sets a "goal-uptake", which is achieved in uVT single-sorbate only simulations by biasing insertions and preventing removes until the goal N is reached. Can accelerate equilibration significantly especially if a good reference value is known. After this, the system equilibrates normally.|
+| `makefrags [int]` | Enables the fragment-maker and creates the number of fragments specified. The function loops through unique atoms by their name (in the .pdb input) and makes fragments that bury each atom in a fractal-like pattern. | NONE |
+| `atoms_per_frag [int, int, int,..]` | Sets the number of atoms that will be created within each fragment. You can do multiple #'s for different fragment sizes. | `250` |
+| `frag_bondlength [double]` | Sets the initial/default bond-length (in Angstroms) for the fragment-maker. If a fragment fails to build within this constraint, it will grow the bond-length until the goal number of atoms is obtained. |`2.1` |
+| `scale_charges [double]` | Multiplies all frozen-atom charge parameters by this factor before running the simulation. | NONE |
+| `sorbate_name [string] [string] [string...]` | Allows user-selected sorbate models (you need not include the sorbate [or anything at all] in the `input_atoms` file IF this is used). You MUST include `sorbate_fugacities` if multi-sorbate (this command) is used in the `uVT` ensemble.| NONE |
+| `sorbate_fugacities [double] [double] [double...]` | Partial pressures (in atm, as explicit fugacities) of sorbates, e.g. `10 10` would yield a total pressure of 20 atm.| NONE |
+| `no_zero_option [on\|off]` | Option to disallow zero movable molecules in the simulation system. | `off` |
+| `write_lammps [on\|off]` | Writes LAMMPS-style inputs from MCMD input at simulation start (for MD simulations). | `off` |
+| `bias_uptake [double] [N \| wt% \| wt%ME \| mmol/g \| mg/g \| cm^3/g \| g/mL \| g/cm^3]` | Sets a "goal-uptake", which is achieved in uVT single-sorbate-only simulations by biasing insertions and preventing removes until the goal N is reached. Can accelerate equilibration/loading significantly especially if a good reference value is known. After this, the system equilibrates normally.| NONE |
 
 
 ## Monte Carlo ONLY
 | **Command**                                    | **Description**                                                                                   | **Default**                       |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:-------------------------------------------------------|
-| `mc_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `1000`.|
-| `finalstep [int]` | Specifies the last step to calculate.|
-| `rotate_option [on\|off]` | Enables rigid-body molecular rotations for movable molecules. Default on. |
-| `volume_change [double]` | A factor that is used to change the volume in NPT MC simulations. Default `2.5` -- Frenkel's value.|
-| `vcp_factor [double]` | A factor used to calculate the probability of doing a volume change in NPT. Default `1.0` -- Frenkel's value.|
-| `displace_factor [double]` | A factor (length in Angstroms) used to calculate random translations of molecules in MC simulations. Default `2.5`.|
-| `insert_factor [double]` | The probability of doing an insert/delete move in uVT MC simluations. Default `0.5`.
-| `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. Default `360.0`.|
-| `mc_pbc [on\|off]` | Enables periodic-boundary conditions. Default `on`.|
-| `total_energy [double]` | Potential energy in K as fixed value for NVE simulations. (Should usually be negative!). NO DEFAULT.|
-| `simulated_annealing [on\|off]` | Option for simulated annealing. Default `off`.|
-| `simulated_annealing_schedule [double]` | A factor for decreasing temperature in S.A. Default `0.9999`.|
-| `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. Default `0.0` K|
-| `fugacity_single [h2\|co2\|n2\|ch4]` | in uVT, specifies the molecule to calculate fugacity (from input pressure) at startup. No default. |
-| `step_offset [int]` | An offset value for Monte Carlo steps, e.g. to pickup restarts and count where you left off. |
-| `input_atoms_xyz [string]` | Option to use an XYZ file for input atoms. This assumes all atoms are Frozen (e.g. part of a MOF) and uses periodic-table mass, UFF LJ params, and van Duijnen polarizabilities by default. Default parameters are only read for element names that match the standard names (e.g. "Na", not "NA" or "Na1"). |
-| `auto_reject_option [on\|off]` | Enables auto-reject feature which can speed up MC simulations. Default `on` for Monte Carlo, ***forced `off` for Molecular Dynamics***. Only useful when using at least the LJ potential. |
-| `auto_reject_r [double]` | Parameter in Angstroms to auto-reject moves if a pair distance is less than this value. Default `0.76`. |
+| `mc_corrtime [int]` | The MC step interval at which output is generated, observable averages re-calculated, etc. | `1000` |
+| `finalstep [int]` | Specifies the last step to perturb system and calculate energy in MC.| NONE |
+| `rotate_option [on\|off]` | Enables rigid-body molecular rotations for movable molecules in MC. | `on` |
+| `volume_change [double]` | A factor that is used to change the volume in NPT MC simulations. | `2.5` -- Frenkel's value.|
+| `vcp_factor [double]` | A factor used to calculate the probability of doing a volume change in NPT. |`1.0` -- Frenkel's value.|
+| `displace_factor [double]` | A factor (length in Angstroms) used to calculate random translations of molecules in MC simulations. |`2.5`|
+| `insert_factor [double]` | The probability of doing an insert/delete move in uVT MC simluations. | `0.5` |
+| `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. |`360.0`|
+| `mc_pbc [on\|off]` | Enables periodic-boundary conditions. |`on`|
+| `total_energy [double]` | Potential energy in K as fixed value for NVE simulations. (Should usually be negative!). | NONE |
+| `simulated_annealing [on\|off]` | Option for simulated annealing. | `off` |
+| `simulated_annealing_schedule [double]` | A factor for exponentially decreasing temperature in S.A. | `0.9999` |
+| `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. |`0.0` |
+| `fugacity_single [h2\|co2\|n2\|ch4]` | in uVT, specifies the molecule to calculate fugacity (from input pressure) at startup. | NONE |
+| `step_offset [int]` | An offset value for Monte Carlo steps, e.g. to pickup restarts and count where you left off. | `0` |
+| `input_atoms_xyz [string]` | Option to use an XYZ file for input atoms. The string is the filename. This assumes all atoms are Frozen (e.g. part of a MOF) and uses periodic-table mass, UFF LJ params, and van Duijnen polarizabilities by default. Point-charges (in e) are optional and can be placed in the 5th column. Default parameters are only read for element names that match the standard names (e.g. "Na", not "NA" or "Na1"). | NONE |
+| `auto_reject_option [on\|off]` | Enables auto-reject feature which can speed up Monte Carlo, ***forced `off` for Molecular Dynamics***. Only useful when using at least the LJ potential. | `on` |
+| `auto_reject_r [double]` | Parameter in Angstroms to auto-reject moves if a pair distance is less than this value. | `0.76` |
 
 
 ## Molecular Dynamics ONLY
