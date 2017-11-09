@@ -89,17 +89,17 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 ## Molecular Dynamics ONLY
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
-| `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `50`.|
-| `md_pbc [on\|off]` | Enables periodic-boundary conditions. Default `on`.|
-| `md_init_vel [double]` | User defined initial velocities for movable molecules. Will randomize directions based on this magnitude in A/fs. If this is not supplied, initial velocities will be determined by Boltzmann velocity from temperature. |
-| `md_dt [double]` | The actual time step used for Molecular Dynamics, in fs. Default `0.1`.|
-| `md_ft [double]` | The time (in fs) to stop the simulation. Default `10000`.|
-| `md_mode [molecular\|atomic]` | MD mode. `molecular` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. Default `molecular`.|
-| `md_rotations [on\|off]` | Enables molecular rotations in MD. Default `on`.|
-| `md_translations [on\off]` | Enables molecular translations in MD. Turning this off is useful, for example, with molecular crystal simulation. Default `on`.|
-| `cuda [on\|off]` | Enables GPU-accelerated Molecular Dynamics (by calculating forces on GPU). Only compatible with CUDA GPUs. Default `off`.|
-| `cuda_block_size [int]` | Specifies threads-per-block for CUDA parallel computation. Good values are typically multiples of the common warp size, 32. Default `256`. |
-| `md_insert_frequency [int]` | Interval number of steps at which to attempt an insert/delete in uVT MD. |
-| `external_force [double] [double] [double]` | Applies a constant external force to all movable molecules. Expressed as a vector (x,y,z) in nanoNewtons nN. No default. `1.0` is a moderate force for atoms. |
-| `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. |
+| `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. |`50`|
+| `md_pbc [on\|off]` | Enables periodic-boundary conditions. | `on` |
+| `md_init_vel [double]` | User defined initial velocities for movable molecules. Will randomize directions based on this magnitude in A/fs. If this is not supplied, initial velocities will be determined from temperature. | NONE |
+| `md_dt [double]` | The actual time step used for Molecular Dynamics, in fs. | `0.1` |
+| `md_ft [double] [string]` | The time to stop the simulation. Units can be fs, ps, ns, us, or ms. | `10000 fs` |
+| `md_mode [molecular\|atomic]` | MD mode. `molecular` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. |`molecular`|
+| `md_rotations [on\|off]` | Enables molecular rotations in MD. |`on`|
+| `md_translations [on\off]` | Enables molecular translations in MD. Turning this off is useful, for example, with molecular crystal simulation. |`on`|
+| `cuda [on\|off]` | Enables GPU-accelerated Molecular Dynamics (by calculating forces on GPU). Only compatible with CUDA GPUs. |`off`|
+| `cuda_block_size [int]` | Specifies threads-per-block for CUDA parallel computation. Good values are typically multiples of the common warp size, 32. |`256`|
+| `md_insert_frequency [int]` | Interval number of steps at which to attempt an insert/delete in uVT MD. | `20` |
+| `external_force [double] [double] [double]` | Applies a constant external force to all movable molecules. Expressed as a vector (x,y,z) in nanoNewtons nN. `1.0 0 0` is a moderate force in the +x direction for molecules. | `0 0 0` |
+| `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. | NONE |
 | `kspace_option [on\|off]` | Enables computation of Ewald k-space (long-range) forces in MD. | `on` |
