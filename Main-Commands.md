@@ -87,8 +87,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 
 
 ## Molecular Dynamics ONLY
-| **Command**                                    | **Description**                                                                                   | **Default**                                     |:------------------------------------------------|
-|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| **Command**                                    | **Description**                                    | **Default**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `50`.|
 | `md_pbc [on\|off]` | Enables periodic-boundary conditions. Default `on`.|
 | `md_init_vel [double]` | User defined initial velocities for movable molecules. Will randomize directions based on this magnitude in A/fs. If this is not supplied, initial velocities will be determined by Boltzmann velocity from temperature. |
