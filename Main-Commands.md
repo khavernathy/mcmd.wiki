@@ -18,7 +18,6 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. | `lj` |
 | `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. | `on` |
 | `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy (including long-range). | `on` |
-
 | `ewald_kmax [int]` | Specifies the maximum k-space vector for Ewald energy/force computation. >3 is generally good. Can be very expensive >7. Default `7`. | 
 | `polar_max_iter [int]` | Change the max number of iterations for dipole solver in polarization energy calculation. Default `4`.|
 | `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. No default. A good value is between 10e-7 and 10e-4. | 
