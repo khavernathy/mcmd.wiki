@@ -4,21 +4,21 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `jobname [string]` | The job's name. | `default_jobname` |
-| `restart` | Automatically restarts a previously halted job by replacing the input atoms file with the existing `restart.pdb`, and saving directory files to `saved_dataX` where `X` automatically counts from 1. Default off.|
-| `mode [mc \| md]` | `mc` for Monte Carlo; `md` for Molecular Dynamics. NO DEFAULT. |
-| `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). Default `off`. |
-| `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. NO DEFAULT. |
-| `input_atoms [string]` | Takes the filename of input atoms in .pdb form (see examples). Not required for `uVT`. | 
-| `output_traj_xyz [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. Default `traj.xyz`. |
-| `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. Default `traj.pdb`. |
-| `draw_box_option [on\|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. Default `on`.|
-| `restart_pdb [string]` | Filename for the restart `input_atoms` file generated at each corrtime. Default `restart.pdb`. |
-| `xyz_traj_option [on\|off]` | Option to (also) write .xyz trajectory output. Default `off`. |
-| `thermo_output [string]` | Takes the filename in which to write thermodynamic data at each corrtime: energy, temperature, pressure, etc. Default `thermo.dat` |
-| `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. Only LJ and ES are available for MD.|
-| `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. Default `on`.|
-| `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy. Default `on`.|
-| `kspace_option [on\|off]` | Enables computation of Ewald k-space forces. Default `on`.|
+| `restart` | Automatically restarts a previously halted job by replacing the input atoms file with the existing `restart.pdb`, and saving directory files to `saved_dataX` where `X` automatically counts from 1. | `off` |
+| `mode [mc \| md]` | `mc` for Monte Carlo; `md` for Molecular Dynamics. | NONE |
+| `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). | `off` |
+| `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. | NONE |
+| `input_atoms [string]` | Takes the filename of input atoms in .pdb form (see examples). Not required for `uVT` simulation. | NONE | 
+| `output_traj_xyz [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. | `traj.xyz`. |
+| `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. | `traj.pdb`. |
+| `draw_box_option [on\|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. | `on` |
+| `restart_pdb [string]` | Filename for the restart `input_atoms` file generated at each corrtime. | `restart.pdb`. |
+| `xyz_traj_option [on\|off]` | Option to (also) write .xyz trajectory output. | `off` |
+| `thermo_output [string]` | Takes the filename in which to write thermodynamic data at each corrtime: energy, temperature, pressure, etc. | `thermo.dat` |
+| `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. | `lj` |
+| `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. | `on` |
+| `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy (including long-range). | `on` |
+
 | `ewald_kmax [int]` | Specifies the maximum k-space vector for Ewald energy/force computation. >3 is generally good. Can be very expensive >7. Default `7`. | 
 | `polar_max_iter [int]` | Change the max number of iterations for dipole solver in polarization energy calculation. Default `4`.|
 | `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. No default. A good value is between 10e-7 and 10e-4. | 
@@ -65,8 +65,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 
 
 ## Monte Carlo ONLY
-| **Command**                                    | **Description**                                                                                   |
-|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| **Command**                                    | **Description**                                                                                   | **Default**                       |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:-------------------------------------------------------|
 | `mc_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `1000`.|
 | `finalstep [int]` | Specifies the last step to calculate.|
 | `rotate_option [on\|off]` | Enables rigid-body molecular rotations for movable molecules. Default on. |
@@ -88,7 +88,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 
 
 ## Molecular Dynamics ONLY
-| **Command**                                    | **Description**                                                                                   |
+| **Command**                                    | **Description**                                                                                   | **Default**                                     |:------------------------------------------------|
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. Default `50`.|
 | `md_pbc [on\|off]` | Enables periodic-boundary conditions. Default `on`.|
@@ -103,3 +103,4 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `md_insert_frequency [int]` | Interval number of steps at which to attempt an insert/delete in uVT MD. |
 | `external_force [double] [double] [double]` | Applies a constant external force to all movable molecules. Expressed as a vector (x,y,z) in nanoNewtons nN. No default. `1.0` is a moderate force for atoms. |
 | `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. |
+| `kspace_option [on\|off]` | Enables computation of Ewald k-space (long-range) forces in MD. | `on` |
