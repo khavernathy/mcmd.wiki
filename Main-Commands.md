@@ -1,8 +1,8 @@
 All of these commands would go in the mcmd input file, which would be run by, e.g.
 `./mcmd myinput.inp`
 
-| **Command**                                    | **Description**                                                                                   |
-|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| **Command**                                    | **Description**                                    | **Default**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `jobname [string]` | The job's name. Default `default_jobname` |
 | `restart` | Automatically restarts a previously halted job by replacing the input atoms file with the existing `restart.pdb`, and saving directory files to `saved_dataX` where `X` automatically counts from 1. Default off.|
 | `mode [mc \| md]` | `mc` for Monte Carlo; `md` for Molecular Dynamics. NO DEFAULT. |
