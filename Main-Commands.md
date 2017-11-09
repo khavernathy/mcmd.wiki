@@ -21,7 +21,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `kspace_option [on\|off]` | Enables computation of Ewald k-space forces. Default `on`.|
 | `ewald_kmax [int]` | Specifies the maximum k-space vector for Ewald energy/force computation. >3 is generally good. Can be very expensive >7. Default `7`. | 
 | `polar_max_iter [int]` | Change the max number of iterations for dipole solver in polarization energy calculation. Default `4`.|
-| `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. No default. | 
+| `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. No default. A good value is between 10e-7 and 10e-4. | 
 | `full_A_matrix [on\|off]` | Option to enable the full Thole Polarization A matrix -- takes more (~double) memory but runs faster. Default `on`. |
 | `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. Default `on`.|
 | `big_pdb_traj [on\|off]` | Forces frozen atoms to be written in trajectory steps in PDB. Default `off`.|
