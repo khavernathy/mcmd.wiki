@@ -9,7 +9,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). | `off` |
 | `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. | NONE |
 | `input_atoms [string]` | Takes the filename of input atoms in .pdb form (see examples). Not required for `uVT` simulation. | NONE | 
-| `output_traj_xyz [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. | `traj.xyz`. |
+| `output_traj_xyz [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. Especially useful if you view trajectories for uVT simulation using VMD. | `traj.xyz`. |
 | `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. | `traj.pdb`. |
 | `draw_box_option [on\|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. | `on` |
 | `restart_pdb [string]` | Filename for the restart `input_atoms` file generated at each corrtime. | `restart.pdb`. |
@@ -18,40 +18,40 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. | `lj` |
 | `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. | `on` |
 | `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy (including long-range). | `on` |
-| `ewald_kmax [int]` | Specifies the maximum k-space vector for Ewald energy/force computation. >3 is generally good. Can be very expensive >7. Default `7`. | 
-| `polar_max_iter [int]` | Change the max number of iterations for dipole solver in polarization energy calculation. Default `4`.|
-| `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. No default. A good value is between 10e-7 and 10e-4. | 
-| `full_A_matrix [on\|off]` | Option to enable the full Thole Polarization A matrix -- takes more (~double) memory but runs faster. Default `on`. |
-| `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. Default `on`.|
-| `big_pdb_traj [on\|off]` | Forces frozen atoms to be written in trajectory steps in PDB. Default `off`.|
-| `big_xyz_traj [on\|off]` | Forces frozen atoms to be written in trajectory steps in XYZ. Default `off`.|
-| `com_option [on\|off]` | Enables on-the-fly center-of-mass calculation which adds a `COM` atom to the output files in each frame. Default off.|
-| `pdb_long [on\|off]` | Enables long (%8.6f instead of %8.3f) output for greater precision on atom coordinates. Do NOT enable if you plan to view .pdb output in VMD. Default `off`.|
-| `dist_within [on\|off]` | Enables on-the-fly counter of atoms within a specified radius from the origin at each corrtime. Default `off`. |
-| `dist_within_target [string]` | Takes the (PDB input label) name of the atom to calculate for `dist_within`. |
-| `dist_within_radius [double]` | Takes the radius from the origin in which to count occurrences of selected atom. |
-| `auto_center [on\|off]` | Enables automatic centering of all atoms to the origin before beginning simulation. Important to make sure atoms fit in periodic box. Default `on`. |
-| `temperature [double]` | Temperature in K |
-| `pressure [double]` | Pressure in atm|
-| `sig_override [string] [double]` | Manually changes the LJ sigma parameter for atoms by name. For multiple, issue this command in multiple lines.|
-| `eps_override [string] [double]` | Does likewise for LJ epsilon parameter.|
-| `radial_dist [on\|off]` | Enables radial-distribution calculation, which updates every corrtime. Default `off`.|
-| `radial_bin_size [double]` | Specifies the bin size for g(r) in A. Default `0.1`.|
-| `radial_max_dist [double]` | Sets the cutoff for relevant g(r) distance calculations between atoms. Default `10.0`.|
-| `radial_centroid [string]` | Supplies name of atom to calculate as the the center of g(r) interactions.|
-| `radial_counterpart [string]` | Supplies the other atom to calculate distance from `radial_centroid`. |
-| `radial_file [string]` | Specifies name of output file for g(r). Default `radial_distribution.dat`. Supplies bin-counts as a function of distance. |
-| `histogram [on\|off]` | Option for histogram output (which can be viewed in VMD). Default `on`. |
-| `histogram_output [string]` | Filename for histogram output.  Default `histogram.dx` |
-| `histogram_resolution [double]` | Resolution of histogram bins. Default `0.7` Angstroms. |
-| `lj_uff [on\|off]` | Option to set all atoms' Lennard-Jones sigma and epsilon to UFF values (overrides other input) |
-| `vand_polar [on\|off]` | Option to set all atoms' polarizability parameters to van Duijnen values (overrides other input) | 
-| `manual_cutoff [double]` | Overrides the pair-interaction spherical cutoff radius (calculated from box parameters) with user-defined value. |
-| `crystalbuild [on\|off]` | Enables the crystal builder (to build super-cells automatically). Default `off`. |
-| `crystalbuild_x [int]` | Multiplicity of crystal in x-direction (e.g. `2` will duplicate the cell in x). |
-| `crystalbuild_y [int]` | Same for y-direction. |
-| `crystalbuild_z [int]` | Same for z-direction. |
-| `crystalbuild_includemovers [on\|off]` | Option to include movable molecules when duplicating system. Default off. |
+| `ewald_kmax [int]` | Specifies the maximum k-space vector for Ewald energy/force computation. >3 is generally good. Can be very expensive for large systems if >=5. |`7` | 
+| `polar_max_iter [int]` | Change the max number of iterations for dipole solver in polarization energy calculation. | `4` |
+| `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. (the iteration-cap is the default method). A good value is between 10e-7 and 10e-4. | NONE |
+| `full_A_matrix [on\|off]` | Option to enable the full Thole Polarization A matrix -- takes more (~double) memory but runs faster. | `on` |
+| `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. | `on` |
+| `big_pdb_traj [on\|off]` | Forces frozen atoms to be (re-)written in trajectory steps in PDB. | `off` |
+| `big_xyz_traj [on\|off]` | Forces frozen atoms to be (re-)written in trajectory steps in XYZ. | `off` |
+| `com_option [on\|off]` | Enables on-the-fly center-of-mass calculation which adds a `COM` atom to the output files in each frame. | `off` |
+| `pdb_long [on\|off]` | Enables long (%8.6f instead of %8.3f) output for greater precision on atom coordinates. Do NOT enable if you plan to view .pdb output in VMD. | `off` |
+| `dist_within [on\|off]` | Enables on-the-fly counter of atoms within a specified radius from the origin at each corrtime. | `off` |
+| `dist_within_target [string]` | Takes the (PDB input label) name of the atom to calculate for `dist_within`. | NONE |
+| `dist_within_radius [double]` | Takes the radius from the origin in which to count occurrences of selected atom. | NONE |
+| `auto_center [on\|off]` | Enables automatic centering of all atoms to the origin (0,0,0) before beginning simulation. Important to make sure atoms fit in periodic box. | `on` |
+| `temperature [double]` | Temperature in K for fixed-T simulations. | NONE |
+| `pressure [double]` | Pressure in atm for fixed-P simulations (including uVT because chemical potential is auto-generated from pressure using equations-of-state). | `1.0` |
+| `sig_override [string] [double]` | Manually changes the LJ sigma parameter for atoms by name. For multiple, issue this command in multiple lines.| NONE |
+| `eps_override [string] [double]` | Does likewise for LJ epsilon parameter.| NONE |
+| `radial_dist [on\|off]` | Enables radial-distribution calculation, which updates every corrtime. | `off` |
+| `radial_bin_size [double]` | Specifies the bin size for g(r) in A. | `0.1` |
+| `radial_max_dist [double]` | Sets the cutoff for relevant g(r) distance calculations between atoms. | `10.0` |
+| `radial_centroid [string]` | Supplies name of atom (site) to calculate as the the center of g(r) interactions.| NONE |
+| `radial_counterpart [string]` | Supplies the other atom to calculate distance from `radial_centroid`. | NONE |
+| `radial_file [string]` | Specifies name of output file for g(r). Supplies bin-counts as a function of pair-distance. | `radial_distribution.datX` (X = pair id for multiple) |
+| `histogram [on\|off]` | Option for histogram output (which can be viewed in VMD). | `on` |
+| `histogram_output [string]` | Filename for histogram output. |`histogram.dx` |
+| `histogram_resolution [double]` | Resolution of histogram bins in Angstroms. | `0.7` |
+| `lj_uff [on\|off]` | Option to set all atoms' Lennard-Jones sigma and epsilon to UFF (Rappe et al.) values (overrides other input) | `off` |
+| `vand_polar [on\|off]` | Option to set all atoms' point-polarizability parameters to van Duijnen values (overrides other input) | `off` |
+| `manual_cutoff [double]` | Overrides the pair-interaction spherical cutoff radius (auto-calculated from box parameters as 1/2 min. length) with user-defined value. | NONE |
+| `crystalbuild [on\|off]` | Enables the crystal builder (to build super-cells automatically). | `off` |
+| `crystalbuild_x [int]` | Multiplicity of crystal in x-direction (e.g. `2` will duplicate the cell in x). | 1 |
+| `crystalbuild_y [int]` | Same for y-direction. | 1|
+| `crystalbuild_z [int]` | Same for z-direction. | 1|
+| `crystalbuild_includemovers [on\|off]` | Option to include movable molecules when duplicating system. | `off` |
 | `makefrags [int]` | Enables the fragment-maker and creates the number of fragments specified. The function loops through unique atoms by their name (in the .pdb input) and makes fragments that bury each atom in a fractal-like pattern. |
 | `atoms_per_frag [int, int, int,..]` | Sets the number of atoms that will be created within each fragment. Default `250`. You can do multiple for different fragment sizes. |
 | `frag_bondlength [double]` | Sets the initial/default bond-length (in Angstroms) for the fragment-maker. If a fragment fails to build within this constraint, it will grow the bond-length until the goal number of atoms is obtained. Default `2.1`. |
