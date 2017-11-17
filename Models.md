@@ -1,4 +1,4 @@
-mcmd has built-in gas-molecule models for easy simulations of different sorbates.
+MCMD has built-in gas-molecule models for easy simulations of different sorbates.
 
 All of the models can be found in <a href="https://github.com/khavernathy/mcmd/blob/master/src/system_functions.cpp">the source code</a>, starting at line ~357.
 
