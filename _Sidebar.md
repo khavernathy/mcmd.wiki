@@ -4,6 +4,8 @@
 
 [Readme](https://github.com/khavernathy/mcmd/blob/master/README.md)
 
+[Input formats](https://github.com/khavernathy/mcmd/wiki/Input-formats)
+
 [Commands](https://github.com/khavernathy/mcmd/wiki/Main-Commands)
 
 [Built-in Models](https://github.com/khavernathy/mcmd/wiki/Models)
