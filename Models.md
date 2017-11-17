@@ -9,8 +9,8 @@ Or, for multi-sorbate simulation: <br />
 `sorbate_name h2_bss co2_phast ch4_9site water`<br />
 `sorbate_fugacities 0.7 0.3 1.0 2.5`
 
-| **Model**                                    | **Description**                                                                                   |
-|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| **Model**                                    | **Description**                                                                                   | **Number of sites**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | **Hydrogen** | |
 | h2_buch | The Buch model for hydrogen. It's single-site; super basic. Repulsion-dispersion parameters only. |
 | h2_dl | The Darkrim-Levesque model for hydrogen. Includes electrostatics. |
