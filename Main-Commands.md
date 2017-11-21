@@ -13,7 +13,6 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. | `traj.pdb`. |
 | `draw_box_option [on\|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. | `on` |
 | `restart_pdb [string]` | Filename for the restart `input_atoms` file generated at each corrtime. | `restart.pdb`. |
-| `xyz_traj_option [on\|off]` | Option to (also) write .xyz trajectory output. | `off` |
 | `thermo_output [string]` | Takes the filename in which to write thermodynamic data at each corrtime: energy, temperature, pressure, etc. | `thermo.dat` |
 | `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. | `lj` |
 | `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. | `on` |
@@ -22,7 +21,9 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `polar_max_iter [int]` | Change the max number of iterations for dipole solver in polarization energy calculation. | `4` |
 | `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. (the iteration-cap is the default method). A good value is between 10e-7 and 10e-4. | NONE |
 | `full_A_matrix [on\|off]` | Option to enable the full Thole Polarization A matrix -- takes more (~double) memory but runs faster. | `on` |
-| `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. | `on` |
+| `traj [on\|off]` | Option to write trajectory frames (positions of all atoms at each corrtime). | `on` |
+| `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. | `off` |
+| `xyz_traj_option [on\|off]` | Option to (also) write .xyz trajectory output. | `on` |
 | `big_pdb_traj [on\|off]` | Forces frozen atoms to be (re-)written in trajectory steps in PDB. | `off` |
 | `big_xyz_traj [on\|off]` | Forces frozen atoms to be (re-)written in trajectory steps in XYZ. | `off` |
 | `com_option [on\|off]` | Enables on-the-fly center-of-mass calculation which adds a `COM` atom to the output files in each frame. | `off` |
