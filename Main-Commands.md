@@ -14,7 +14,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `draw_box_option [on\|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. | `on` |
 | `restart_pdb [string]` | Filename for the restart `input_atoms` file generated at each corrtime. | `restart.pdb`. |
 | `thermo_output [string]` | Takes the filename in which to write thermodynamic data at each corrtime: energy, temperature, pressure, etc. | `thermo.dat` |
-| `potential_form [lj \| ljes \| ljespolar \| ljpolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. | `lj` |
+| `potential_form [lj \| ljes \| ljespolar \| ljpolar \| tt \| ttes \| ttespolar \| commy \| commyes \| commyespolar]` | Dictates which functions to use for potential energy and force (MD only) calculations: lj=Lennard-Jones repulsion-dispersion; tt=Tang-Toennies RD; es=Ewald electrostatics; polar=polarization energy; commy=a VDW RD potential which is a hybrid of LJ and a form from a 1961 paper linked in commy.cpp. | `lj` |
 | `rd_lrc [on\|off]` | Enables Lennard-Jones long-range corrections to the potential energy. | `on` |
 | `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy (including long-range). | `on` |
 | `ewald_kmax [int]` | Specifies the maximum k-space vector for Ewald energy/force computation. >3 is generally good. Can be very expensive for large systems if >=5. |`7` | 
