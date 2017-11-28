@@ -4,7 +4,7 @@ There are 3 input formats for atoms:
 1. Blank (no input file) -- valid for uVT ensemble simulations (e.g. filling an empty box to a thermodynamically reasonable density of gas)
 2. XYZ format (`input_atoms_xyz myfile.xyz`), with columns as follows:
 
-NOTE: The first line should contain the total number of atoms. The second line can contain anything, e.g. a comment. The 3rd and below lines are thus:
+NOTE: The first line should contain the total number of atoms. The second line can contain anything, e.g. a comment. All atoms are assumed **frozen** for .xyz input. The 3rd and below lines are thus:
 
 | **Column**                                    | **Description**                                    | **Example**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
