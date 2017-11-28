@@ -3,6 +3,28 @@ There is 1 MCMD input file (in examples, named mcmd.inp). This is a simple text 
 There are 3 input formats for atoms:
 1. Blank (no input file) -- valid for uVT ensemble simulations (e.g. filling an empty box to a thermodynamically reasonable density of gas)
 2. PDB format, with columns as follows:
+| **Column**                                    | **Description**                                    | **Example**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| 1 | "ATOM" verbatim. | `ATOM` |
+| 2 | Atom ID number -- UNIQUE | `1`, `42`, `200` |
+| 3 | Atom label -- 2-4 characters | `Cu`, `H`, `O`, `CU1`, `OXY`, `CO1B` |
+| 4 | Molecule label -- 2-4 characters | `MOF`, `H2O`, `CO2`, `ACE` |
+| 5 | Frozen or mobile marker (`F` atoms will be rigid during simulation) | `F`, `M` |
+| 6 | Molecule ID number -- UNIQUE (for molecule) | `1`, `42`, `200` |
+| 7 | Cartesian coordinate in x direction, in Angstroms | `0`, `254`, `3.138042` |
+| 8 | Cartesian coordinate in y direction, in Angstroms | `1`, `-32`, `5.280000` |
+| 9 | Cartesian coordinate in z direction, in Angstroms | `14`, `0.31`, `-13.41801` |
+| 10 | Mass of atom, in amu (g/mol) | `1.008`, `12.011`, `default` |
+| 11 | Partial charge on atom (in e) | `0`, `-0.4231`, `2.0` |
+| 12 | Polarizability of atom (in Angstrom^3) | `0.922`, `4.1801`, `default` |
+| 13 | Lennard-Jones epsilon (well-depth), in Kelvin | `32.4`, `108.3`, `default` |
+| 14 | Lennard-Jones sigma (r at zero-energy) in Angstroms | `2.4`, `1.99`, `3.2138` |
+| 15 | Tang-Toennies C6 parameter in ???? | |
+| 16 | Tang-Toennies C8 parameter in ???? | |
 
+
+Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, not `FE` or `Fe1`, to load the default values.
+
+Default values for **mass** are taken from the periodic table of elements; For **polarizability**, from van Duijnen et al. (exponential damping); For **Lennard-Jones epsilon**, from the Universal Force Field (UFF) (Rappe et al.); For **Lennard-Jones sigma**, also from UFF.
 
 3. XYZ format, with columns as follows:
