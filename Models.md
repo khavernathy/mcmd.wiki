@@ -32,6 +32,8 @@ Or, for multi-sorbate simulation: <br />
 | co2_becker | A polarizable CO2 model built off of TraPPE, 2017. | 3 |
 | | | |
 | **Nitrogen** | | |
+| n2_polar | A polarizable N2 model, Cioce et al. | 5 |
+| n2_nonpolar | A non-polarizable N2 model, Cioce et al. RD/ES only. | 5 |
 | n2_mcquarrie | Donald McQuarrie's RD-only nitrogen model. | 1 |
 | n2_trappe | The Nitrogen model from TraPPE. RD/ES only. | 3 |
 | | | |
