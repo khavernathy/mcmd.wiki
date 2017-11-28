@@ -18,10 +18,10 @@ There are 3 input formats for atoms:
 | 10 | Mass of atom, in amu (g/mol) | `1.008`, `12.011`, `default` |
 | 11 | Partial charge on atom (in e) | `0`, `-0.4231`, `2.0` |
 | 12 | Polarizability of atom (in Angstrom^3) | `0.922`, `4.1801`, `default` |
-| 13 | Lennard-Jones epsilon (well-depth), in Kelvin | `32.4`, `108.3`, `default` |
-| 14 | Lennard-Jones sigma (r at zero-energy) in Angstroms | `2.4`, `1.99`, `3.2138` |
-| 15 | Tang-Toennies C6 parameter in ???? | |
-| 16 | Tang-Toennies C8 parameter in ???? | |
+| 13 | Lennard-Jones epsilon (well-depth), in Kelvin [ or Tang-Toennies `b` parameter ] | `32.4`, `108.3`, `default` |
+| 14 | Lennard-Jones sigma (r at zero-energy) in Angstroms [ or Tang-Toennies `sigma` parameter ] | `2.4`, `1.99`, `3.2138` |
+| 15 | Tang-Toennies `C6` parameter in ???? | |
+| 16 | Tang-Toennies `C8` parameter in ???? | |
 
 
 Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, not `FE` or `Fe1`, to load the default values.
