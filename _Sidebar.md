@@ -10,3 +10,5 @@
 
 [Built-in Models](https://github.com/khavernathy/mcmd/wiki/Models)
 
+[Visualization](https://github.com/khavernathy/mcmd/wiki/Visualization)
+
