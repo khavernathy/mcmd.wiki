@@ -14,10 +14,14 @@ NOTE: The first line should contain the total number of atoms. The second line c
 | 4 | Cartesian coordinate in z direction, in Angstroms | `14`, `0.31`, `-13.41801` |
 | 5 | Partial charge on atom (in e) [optional] | `0`, `-0.4231`, `2.0` |
 
-Example .xyz atoms input file:
+Example .xyz atoms input file (the first 4 atoms in MOF-5):
 
-``
-
+    4
+    
+    Zn  7.568   5.314   -7.516  1.85300
+    Zn  5.335   -5.287  -5.283  1.85300
+    Zn  5.335   7.547   7.551   1.85300
+    Zn  5.335   -7.520  7.551   1.85300
 
 3. PDB format (`input_atoms myfile.pdb`), with columns as follows:
 
@@ -40,7 +44,7 @@ Example .xyz atoms input file:
 | 15 | Tang-Toennies `C6` parameter in ???? | |
 | 16 | Tang-Toennies `C8` parameter in ???? | |
 
-Example .pdb atoms input file:
+Example .pdb atoms input file (4 Acetylene molecules):
 
     ATOM      1 C2H2 Ac M    1    -24.395 -25.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
     ATOM      2 C2H2 Ac M    1    -25.605 -25.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
