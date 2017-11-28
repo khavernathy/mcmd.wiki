@@ -4,9 +4,9 @@
 
 [Readme](https://github.com/khavernathy/mcmd/blob/master/README.md)
 
-[Atoms Input formats](https://github.com/khavernathy/mcmd/wiki/Atoms-Input-formats)
+[Main Input Commands](https://github.com/khavernathy/mcmd/wiki/Main-Input-Commands)
 
-[Commands](https://github.com/khavernathy/mcmd/wiki/Main-Commands)
+[Atoms Input formats](https://github.com/khavernathy/mcmd/wiki/Atoms-Input-formats)
 
 [Built-in Models](https://github.com/khavernathy/mcmd/wiki/Models)
 
