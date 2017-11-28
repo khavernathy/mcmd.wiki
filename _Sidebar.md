@@ -4,7 +4,7 @@
 
 [Readme](https://github.com/khavernathy/mcmd/blob/master/README.md)
 
-[Input formats](https://github.com/khavernathy/mcmd/wiki/Input-formats)
+[Atoms Input formats](https://github.com/khavernathy/mcmd/wiki/Input-formats)
 
 [Commands](https://github.com/khavernathy/mcmd/wiki/Main-Commands)
 
