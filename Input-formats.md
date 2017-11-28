@@ -14,6 +14,11 @@ NOTE: The first line should contain the total number of atoms. The second line c
 | 4 | Cartesian coordinate in z direction, in Angstroms | `14`, `0.31`, `-13.41801` |
 | 5 | Partial charge on atom (in e) [optional] | `0`, `-0.4231`, `2.0` |
 
+Example .xyz atoms input file:
+
+``
+
+
 3. PDB format (`input_atoms myfile.pdb`), with columns as follows:
 
 | **Column**                                    | **Description**                                    | **Example**                                                                                   |
@@ -35,7 +40,24 @@ NOTE: The first line should contain the total number of atoms. The second line c
 | 15 | Tang-Toennies `C6` parameter in ???? | |
 | 16 | Tang-Toennies `C8` parameter in ???? | |
 
+Example .pdb atoms input file:
 
+`ATOM      1 C2H2 Ac M    1    -24.395 -25.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
+ATOM      2 C2H2 Ac M    1    -25.605 -25.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
+ATOM      3 H2C2 Ac M    1    -23.335 -25.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
+ATOM      4 H2C2 Ac M    1    -26.665 -25.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
+ATOM      5 C2H2 Ac M    2    -14.395 -25.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
+ATOM      6 C2H2 Ac M    2    -15.605 -25.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
+ATOM      7 H2C2 Ac M    2    -13.335 -25.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
+ATOM      8 H2C2 Ac M    2    -16.665 -25.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
+ATOM      9 C2H2 Ac M    3     -4.395 -25.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
+ATOM     10 C2H2 Ac M    3     -5.605 -25.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
+ATOM     11 H2C2 Ac M    3     -3.335 -25.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
+ATOM     12 H2C2 Ac M    3     -6.665 -25.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
+ATOM     13 C2H2 Ac M    4    -24.395 -15.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
+ATOM     14 C2H2 Ac M    4    -25.605 -15.000 -25.000 12.01070 -0.29121  1.55140  3.00366  3.41104   39.44099 1123.91000
+ATOM     15 H2C2 Ac M    4    -23.335 -15.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
+ATOM     16 H2C2 Ac M    4    -26.665 -15.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000`
 
 Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, not `FE` or `Fe1`, to load the default values. The hardcoded values can be found in [the source code](https://github.com/khavernathy/mcmd/blob/master/src/classes.cpp). Default values will be loaded automatically for .xyz inputs, but the same naming rule applies.
 
