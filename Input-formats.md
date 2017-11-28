@@ -19,12 +19,12 @@ There are 3 input formats for atoms:
 | 11 | Partial charge on atom (in e) | `0`, `-0.4231`, `2.0` |
 | 12 | Polarizability of atom (in Angstrom^3) | `0.922`, `4.1801`, `default` |
 | 13 | Lennard-Jones epsilon (well-depth), in Kelvin [ or Tang-Toennies `b` parameter ] | `32.4`, `108.3`, `default` |
-| 14 | Lennard-Jones sigma (r at zero-energy) in Angstroms [ or Tang-Toennies `sigma` parameter ] | `2.4`, `1.99`, `3.2138` |
+| 14 | Lennard-Jones sigma (r at zero-energy) in Angstroms [ or Tang-Toennies `sigma` parameter ] | `2.4`, `1.99`, `default` |
 | 15 | Tang-Toennies `C6` parameter in ???? | |
 | 16 | Tang-Toennies `C8` parameter in ???? | |
 
 
-Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, not `FE` or `Fe1`, to load the default values.
+Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, not `FE` or `Fe1`, to load the default values. The hardcoded values can be found in [the source code](https://github.com/khavernathy/mcmd/blob/master/src/classes.cpp).
 
 Default values for **mass** are taken from the periodic table of elements; For **polarizability**, from van Duijnen et al. (exponential damping); For **Lennard-Jones epsilon**, from the Universal Force Field (UFF) (Rappe et al.); For **Lennard-Jones sigma**, also from UFF.
 
