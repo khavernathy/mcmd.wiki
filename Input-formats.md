@@ -2,7 +2,19 @@ There is 1 MCMD input file (in examples, named mcmd.inp). This is a simple text 
 
 There are 3 input formats for atoms:
 1. Blank (no input file) -- valid for uVT ensemble simulations (e.g. filling an empty box to a thermodynamically reasonable density of gas)
-2. PDB format, with columns as follows:
+2. XYZ format (`input_atoms_xyz myfile.xyz`), with columns as follows:
+
+NOTE: The first line should contain the total number of atoms. The second line can contain anything, e.g. a comment. The 3rd and below lines are thus:
+
+| **Column**                                    | **Description**                                    | **Example**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| 1 | Atom label -- 2-4 characters | `Cu`, `H`, `O`, `CU1`, `OXY`, `CO1B` |
+| 2 | Cartesian coordinate in x direction, in Angstroms | `0`, `254`, `3.138042` |
+| 3 | Cartesian coordinate in y direction, in Angstroms | `1`, `-32`, `5.280000` |
+| 4 | Cartesian coordinate in z direction, in Angstroms | `14`, `0.31`, `-13.41801` |
+| 5 | Partial charge on atom (in e) [optional] | `0`, `-0.4231`, `2.0` |
+
+3. PDB format (`input_atoms myfile.pdb`), with columns as follows:
 
 | **Column**                                    | **Description**                                    | **Example**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
@@ -24,8 +36,7 @@ There are 3 input formats for atoms:
 | 16 | Tang-Toennies `C8` parameter in ???? | |
 
 
-Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, not `FE` or `Fe1`, to load the default values. The hardcoded values can be found in [the source code](https://github.com/khavernathy/mcmd/blob/master/src/classes.cpp).
+
+Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, not `FE` or `Fe1`, to load the default values. The hardcoded values can be found in [the source code](https://github.com/khavernathy/mcmd/blob/master/src/classes.cpp). Default values will be loaded automatically for .xyz inputs, but the same naming rule applies.
 
 Default values for **mass** are taken from the periodic table of elements; For **polarizability**, from van Duijnen et al. (exponential damping); For **Lennard-Jones epsilon**, from the Universal Force Field (UFF) (Rappe et al.); For **Lennard-Jones sigma**, also from UFF.
-
-3. XYZ format, with columns as follows:
