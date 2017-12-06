@@ -103,3 +103,11 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `external_force [double] [double] [double]` | Applies a constant external force to all movable molecules. Expressed as a vector (x,y,z) in nanoNewtons nN. `1.0 0 0` is a moderate force in the +x direction for molecules. | `0 0 0` |
 | `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. | NONE |
 | `kspace_option [on\|off]` | Enables computation of Ewald k-space (long-range) forces in MD. | `on` |
+
+## Optimizations ONLY
+| **Command**                                    | **Description**                                    | **Default**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| `bondlength [double]` | Assigns maximum distance, in Angstroms, to dynamically define bonds. | `1.5` |
+| `opt_convergence [double]` | Assigns the convergence delta-energy, in kcal/mol. | `0.00001` |
+| `opt_step_limit [int]` | Assigns maximum number of optimization steps for convergence. | `10000` |
+| `opt_mode [mc\|sd]` | Optimization method: `mc` = Monte Carlo; `sd` = Steepest Descent. | `mc` |
