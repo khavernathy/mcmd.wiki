@@ -9,6 +9,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). | `off` |
 | `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. | NONE |
 | `input_atoms [string]` | Takes the filename of input atoms in .pdb form (see examples). Not required for `uVT` simulation. | NONE | 
+| `input_atoms_xyz [string]` | Option to use an XYZ file for input atoms. The string is the filename. This assumes all atoms are Frozen (e.g. part of a MOF) and uses periodic-table mass, UFF LJ params, and van Duijnen polarizabilities by default. Point-charges (in e) are optional and can be placed in the 5th column. Default parameters are only read for element names that match the standard names (e.g. "Na", not "NA" or "Na1"). | NONE |
 | `output_traj_xyz [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. Especially useful if you view trajectories for uVT simulation using VMD. | `traj.xyz`. |
 | `output_traj_pdb [string]` | Takes the filename in which to write .pdb trajectory file every corrtime. | `traj.pdb`. |
 | `draw_box_option [on\|off]` | Enables creation of the simulation box in the `restart_pdb` and `output_traj_pdb` files. | `on` |
@@ -81,7 +82,6 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `simulated_annealing_target [double]` | Target end-temperature (in Kelvin) for simulated annealing. |`0.0` |
 | `fugacity_single [h2\|co2\|n2\|ch4]` | in uVT, specifies the molecule to calculate fugacity (from input pressure) at startup. | NONE |
 | `step_offset [int]` | An offset value for Monte Carlo steps, e.g. to pickup restarts and count where you left off. | `0` |
-| `input_atoms_xyz [string]` | Option to use an XYZ file for input atoms. The string is the filename. This assumes all atoms are Frozen (e.g. part of a MOF) and uses periodic-table mass, UFF LJ params, and van Duijnen polarizabilities by default. Point-charges (in e) are optional and can be placed in the 5th column. Default parameters are only read for element names that match the standard names (e.g. "Na", not "NA" or "Na1"). | NONE |
 | `auto_reject_option [on\|off]` | Enables auto-reject feature which can speed up Monte Carlo, ***forced `off` for Molecular Dynamics***. Only useful when using at least the LJ potential. | `on` |
 | `auto_reject_r [double]` | Parameter in Angstroms to auto-reject moves if a pair distance is less than this value. | `0.76` |
 
