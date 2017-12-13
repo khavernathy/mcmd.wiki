@@ -107,7 +107,11 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 ## Optimizations ONLY
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| `opt_mode [mc\|sd]` | Optimization method: `mc` = Monte Carlo; `sd` = Steepest Descent. | `mc` |
 | `bondlength [double]` | Assigns maximum distance, in Angstroms, to dynamically define bonds. | `1.5` |
 | `opt_convergence [double]` | Assigns the convergence delta-energy, in kcal/mol. | `0.00001` |
 | `opt_step_limit [int]` | Assigns maximum number of optimization steps for convergence. | `10000` |
-| `opt_mode [mc\|sd]` | Optimization method: `mc` = Monte Carlo; `sd` = Steepest Descent. | `mc` |
+| `opt_bonds [on\|off]` | Includes bonded stretching for optimization calculation. | `on` |
+| `opt_angles [on\|off]` | Includes angle bending for optimization calculation. | `on` |
+| `opt_dihedrals [on\|off]` | Includes dihedral bending (torsions) for optimization calculation. | `on` |
+| `opt_LJ [on\|off]` | Includes non-bonded Lennard-Jones interactions for optimization calculation. | `on` |
