@@ -115,3 +115,4 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `opt_angles [on\|off]` | Includes angle bending for optimization calculation. | `on` |
 | `opt_dihedrals [on\|off]` | Includes dihedral bending (torsions) for optimization calculation. | `on` |
 | `opt_LJ [on\|off]` | Includes non-bonded Lennard-Jones interactions for optimization calculation. | `on` |
+| `opt_ES [on\|off]` | Includes non-bonded electrostatic interactions for optimization calculation. | `on` |
