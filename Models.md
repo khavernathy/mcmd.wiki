@@ -68,6 +68,8 @@ Or, for multi-sorbate simulation: <br />
 | h2o_roney | Ben Roney's polarizable water model. | 3 |
 | h2o_pol3 | The Pol3 polarizable water model. | 3 |
 | | | |
+| **Sulfur Dioxide** | | |
+| so2 | Model used by Peng et al. (DOI 10.1021/acs.jpcc.7b01925) | 3 |
 | **Methanol** | | |
 | ch3oh | Franz methanol model. | 6 |
 | | | |
