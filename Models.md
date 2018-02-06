@@ -30,6 +30,7 @@ Or, for multi-sorbate simulation: <br />
 | co2_phast* | Same but with polarization. | 5 |
 | co2_trappe | The TraPPE model for CO2. No polarization. | 3 |
 | co2_becker | A polarizable CO2 model built off of TraPPE, 2017. | 3 |
+| co2_epm2 | A non-polarizable CO2 model by Harris and Yung, 1995. | 3 |
 | | | |
 | **Nitrogen** | | |
 | n2_polar | A polarizable N2 model, Cioce et al. | 5 |
