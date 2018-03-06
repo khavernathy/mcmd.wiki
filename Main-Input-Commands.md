@@ -84,7 +84,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `step_offset [int]` | An offset value for Monte Carlo steps, e.g. to pickup restarts and count where you left off. | `0` |
 | `auto_reject_option [on\|off]` | Enables auto-reject feature which can speed up Monte Carlo, ***forced `off` for Molecular Dynamics***. Only useful when using at least the LJ potential. | `on` |
 | `auto_reject_r [double]` | Parameter in Angstroms to auto-reject moves if a pair distance is less than this value. | `0.76` |
-| `feynman_hibbs` [on\|off]` | Enables Feynmann-Hibbs Quantum corrections to energy calculation (useful especially for small molecules e.g. hydrogen). | `off` |
+| `feynman_hibbs [on\|off]` | Enables Feynmann-Hibbs Quantum corrections to energy calculation (useful especially for small molecules e.g. hydrogen). | `off` |
 | `fh_order [2\|4]` | Chooses second or fourth order correction for Feynman-Hibbs corrections. | `4` | 
 
 
