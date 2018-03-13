@@ -65,7 +65,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `bias_uptake [double] [N \| wt% \| wt%ME \| mmol/g \| mg/g \| cm^3/g \| g/mL \| g/cm^3]` | Sets a "goal-uptake", which is achieved in uVT single-sorbate-only simulations by biasing insertions and preventing removes until the goal N is reached. Can accelerate equilibration/loading significantly especially if a good reference value is known. After this, the system equilibrates normally.| NONE |
 
 
-## Monte Carlo ONLY
+## Monte Carlo
 | **Command**                                    | **Description**                                                                                   | **Default**                       |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:-------------------------------------------------------|
 | `mc_corrtime [int]` | The MC step interval at which output is generated, observable averages re-calculated, etc. | `1000` |
@@ -89,7 +89,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `fh_order [2\|4]` | Chooses second or fourth order correction for Feynman-Hibbs corrections. | `4` | 
 
 
-## Molecular Dynamics ONLY
+## Molecular Dynamics 
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. |`50`|
@@ -107,7 +107,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. | NONE |
 | `kspace_option [on\|off]` | Enables computation of Ewald k-space (long-range) forces in MD. | `on` |
 
-## Optimizations ONLY
+## Optimizations
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `opt_mode [mc\|sd]` | Optimization method: `mc` = Monte Carlo; `sd` = Steepest Descent. | `sd` |
@@ -119,3 +119,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `opt_dihedrals [on\|off]` | Includes dihedral bending (torsions) for optimization calculation. | `on` |
 | `opt_LJ [on\|off]` | Includes non-bonded Lennard-Jones interactions for optimization calculation. | `on` |
 | `opt_ES [on\|off]` | Includes non-bonded electrostatic interactions for optimization calculation. | `on` |
+
+## Single Point Calculations
+| **Command**                                    | **Description**                                    | **Default**                                                                                   |
+|:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
+
