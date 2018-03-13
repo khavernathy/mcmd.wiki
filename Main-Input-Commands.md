@@ -42,6 +42,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `radial_centroid [string]` | Supplies name of atom (site) to calculate as the the center of g(r) interactions.| NONE |
 | `radial_counterpart [string]` | Supplies the other atom to calculate distance from `radial_centroid`. | NONE |
 | `radial_file [string]` | Specifies name of output file for g(r). Supplies bin-counts as a function of pair-distance. | `radial_distribution.datX` (X = pair id for multiple) |
+| `radial_exclude_molecules [on\|off]` | Option to exclude intramolecular distances in g(r) pair calculations. | `off` |
 | `histogram [on\|off]` | Option for histogram output (which can be viewed in VMD). | `off` |
 | `histogram_output [string]` | Filename for histogram output. |`histogram.dx` |
 | `histogram_resolution [double]` | Resolution of histogram bins in Angstroms. | `0.7` |
