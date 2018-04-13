@@ -7,7 +7,7 @@ They're used just like this (in your input file): <br />
 
 Note, you don't have to use this command. If the input file already has molecules with parameters, MCMD will just load those as the replicable molecules. They are called "prototypes" in the code.
 
-Or, for multi-sorbate simulation: <br />
+For multi-sorbate simulation: <br />
 `sorbate_name h2_bss co2_phast ch4_9site water`<br />
 `sorbate_fugacities 0.7 0.3 1.0 2.5`
 
