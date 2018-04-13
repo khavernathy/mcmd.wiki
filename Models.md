@@ -9,6 +9,8 @@ Or, for multi-sorbate simulation: <br />
 `sorbate_name h2_bss co2_phast ch4_9site water`<br />
 `sorbate_fugacities 0.7 0.3 1.0 2.5`
 
+Note, you don't have to use this command. If the input file already has molecules with parameters, MCMD will just load that as the replicable molecule.
+
 | **Model**                                    | **Description**                                                                                   | **Number of sites**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | **Hydrogen** | | |
