@@ -7,7 +7,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `restart` | Automatically restarts a previously halted job by replacing the input atoms file with the existing `restart.pdb`, and saving directory files to `saved_dataX` where `X` automatically counts from 1. | `off` |
 | `mode [mc \| md \| sp \| opt]` | `mc` for Monte Carlo; `md` for Molecular Dynamics. `sp` for classical single-point energy and multipoles. `opt` for classical optimization. | NONE |
 | `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). | `off` |
-| `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. | NONE |
+| `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. `nve` = Microcanonical; `nvt` = Canonical; `npt` = Isobaric,Isothermal (Gibbs); `uvt` = Grand Canonical. | NONE |
 | `input_atoms [string]` | Takes the filename of input atoms in .pdb form (see [examples](https://github.com/khavernathy/mcmd/wiki/Atoms-Input-formats)). Not required for `uVT` simulation. | NONE | 
 | `input_atoms_xyz [string]` | Option to use an XYZ file for input atoms. The string is the filename. This assumes all atoms are Frozen (e.g. part of a MOF) and uses periodic-table mass, UFF LJ params, and van Duijnen polarizabilities by default. Point-charges (in e) are optional and can be placed in the 5th column. Default parameters are only read for element names that match the standard names (e.g. "Na", not "NA" or "Na1"). | NONE |
 | `output_traj_xyz [string]` | Takes the filename in which to write .xyz trajectory file every corrtime. Especially useful if you view trajectories for uVT simulation using VMD. | `traj.xyz`. |
