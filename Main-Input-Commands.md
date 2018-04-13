@@ -4,7 +4,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
 | `jobname [string]` | The job's name. | `default_jobname` |
-| `restart` | Automatically restarts a previously halted job by replacing the input atoms file with the existing `restart.pdb`, and saving directory files to `saved_dataX` where `X` automatically counts from 1. | `off` |
+| `restart` | Automatically restarts a previously halted job by replacing the input atoms file with the existing `restart.pdb`, and saving directory files to `saved_dataX` where `X` automatically counts from 1. YOU MUST USE THE `input_atoms` command if you plan to restart a job. | `off` |
 | `mode [mc \| md \| sp \| opt]` | `mc` for Monte Carlo; `md` for Molecular Dynamics. `sp` for classical single-point energy and multipoles. `opt` for classical optimization. | NONE |
 | `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). | `off` |
 | `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. `nve` = Microcanonical; `nvt` = Canonical; `npt` = Isobaric,Isothermal (Gibbs); `uvt` = Grand Canonical. | NONE |
