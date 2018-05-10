@@ -92,6 +92,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 ## Molecular Dynamics 
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
+| `omp [int]` | Enables OpenMP parallelization for faster simulation. Argument is number of threads. `0` will disable OpenMP. Requires compilation with OpenMP enabled. | `0` |
 | `integrator [rk4\|vv]` | The method for integrating Newton's equations of motion. `rk4` = Runge Kutte 4th order; `vv` = velocity verlet. | `vv` |
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. |`50`|
 | `md_pbc [on\|off]` | Enables periodic-boundary conditions. | `on` |
