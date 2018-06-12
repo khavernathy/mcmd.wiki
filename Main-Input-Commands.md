@@ -34,8 +34,9 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `auto_center [on\|off]` | Enables automatic centering of all atoms to the origin (0,0,0) before beginning simulation. Important to make sure atoms fit in periodic box. | `on` |
 | `temperature [double]` | Temperature in K for fixed-T simulations. | NONE |
 | `pressure [double]` | Pressure in atm for fixed-P simulations (including uVT because chemical potential is auto-generated from pressure using equations-of-state). | `1.0` |
-| `sig_override [string] [double]` | Manually changes the LJ sigma parameter for atoms by name. For multiple, issue this command in multiple lines.| NONE |
-| `eps_override [string] [double]` | Does likewise for LJ epsilon parameter.| NONE |
+| `sig_override [string] [double]` | Manually changes the LJ sigma parameter for atoms by name. For multiple, issue this command in multiple lines. (Units = Angstrom) | NONE |
+| `eps_override [string] [double]` | Does likewise for LJ epsilon parameter. (Units = Kelvin) | NONE |
+| `charge_override [string] [double]` | Does likewise for the partial charge of this site. (Units = elementary charge) | NONE |
 | `radial_dist [on\|off]` | Enables radial-distribution calculation, which updates every corrtime. | `off` |
 | `radial_bin_size [double]` | Specifies the bin size for g(r) in A. | `0.1` |
 | `radial_max_dist [double]` | Sets the cutoff for relevant g(r) distance calculations between atoms. | `10.0` |
