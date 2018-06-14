@@ -6,6 +6,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `jobname [string]` | The job's name. | `default_jobname` |
 | `restart` | Automatically restarts a previously halted job by replacing the input atoms file with the existing `restart.pdb`, and saving directory files to `saved_dataX` where `X` automatically counts from 1. YOU MUST USE THE `input_atoms` command if you plan to restart a job. | `off` |
 | `mode [mc \| md \| sp \| opt]` | `mc` for Monte Carlo; `md` for Molecular Dynamics. `sp` for classical single-point energy and multipoles. `opt` for classical optimization. | NONE |
+| `omp [int]` | Enables OpenMP parallelization for faster simulation. Argument is number of threads. `0` will disable OpenMP. Requires compilation with OpenMP enabled. | `0` |
 | `checkpoints_option [on \| off]` | Displays checkpoints from code with relevant timing info (for debugging). | `off` |
 | `ensemble [nve\|nvt\|npt\|uvt]` | Thermodynamic ensemble. `nve` = Microcanonical; `nvt` = Canonical; `npt` = Isobaric,Isothermal (Gibbs); `uvt` = Grand Canonical. | NONE |
 | `input_atoms [string]` | Takes the filename of input atoms in .pdb form (see [examples](https://github.com/khavernathy/mcmd/wiki/Atoms-Input-formats)). Not required for `uVT` simulation. | NONE | 
@@ -93,7 +94,6 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 ## Molecular Dynamics 
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
-| `omp [int]` | Enables OpenMP parallelization for faster simulation. Argument is number of threads. `0` will disable OpenMP. Requires compilation with OpenMP enabled. | `0` |
 | `integrator [rk4\|vv]` | The method for integrating Newton's equations of motion. `rk4` = Runge Kutte 4th order; `vv` = velocity verlet. | `vv` |
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. |`50`|
 | `md_pbc [on\|off]` | Enables periodic-boundary conditions. | `on` |
