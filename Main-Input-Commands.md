@@ -109,6 +109,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `external_force [double] [double] [double] [int]` | Applies a constant external force to all movable molecules. Expressed as a vector (x,y,z) in nanoNewtons nN followed by an integer of how often (in steps) the force should apply. `1.0 0 0 1` is a moderate force in the +x direction for molecules applied every step. | `0.0 0.0 0.0 1` |
 | `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. | NONE |
 | `kspace_option [on\|off]` | Enables computation of Ewald k-space (long-range) forces in MD. | `on` |
+| `input_structure_ff [on\|off]` | Option to use the input atomic structure for equilibrium bondlength, angle and dihedral parameters. If off, MCMD defaults to UFF/UFF4MOF parameters. | `off` |
 
 ## Optimizations
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
