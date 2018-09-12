@@ -106,6 +106,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `cuda [on\|off]` | Enables GPU-accelerated Molecular Dynamics (by calculating forces on GPU). Only compatible with CUDA GPUs. |`off`|
 | `cuda_block_size [int]` | Specifies threads-per-block for CUDA parallel computation. Good values are typically multiples of the common warp size, 32. |`256`|
 | `md_insert_frequency [int]` | Interval number of steps at which to attempt an insert/delete in uVT MD. | `20` |
+| `calc_pressure_option [on\off]` | Enables virial pressure calculator (NVT ensemble only). | `on` for NVT; `off` for others.|
 | `external_force [double] [double] [double] [int]` | Applies a constant external force to all movable molecules. Expressed as a vector (x,y,z) in nanoNewtons nN followed by an integer of how often (in steps) the force should apply. `1.0 0 0 1` is a moderate force in the +x direction for molecules applied every step. | `0.0 0.0 0.0 1` |
 | `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. | NONE |
 | `kspace_option [on\|off]` | Enables computation of Ewald k-space (long-range) forces in MD. | `on` |
