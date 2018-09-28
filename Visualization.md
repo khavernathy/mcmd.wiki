@@ -4,3 +4,5 @@ The trajectory and restart files output from simulations can be viewed in VMD vi
 
 `vmd traj.xyz`, or
 `vmd -pdb restart.pdb`
+
+To view a trajectory with a changing number of particles, use the command `topo readvarxyz traj.xyz` in VMD.
