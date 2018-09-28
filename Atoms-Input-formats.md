@@ -63,6 +63,6 @@ Example .pdb atoms input file (4 Acetylene molecules):
     ATOM     15 H2C2 Ac M    4    -23.335 -15.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
     ATOM     16 H2C2 Ac M    4    -26.665 -15.000 -25.000  1.00790  0.29121  0.14480  4.65511  1.72667    0.76016  0.00000
 
-Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, not `FE` or `Fe1`, to load the default values. The hardcoded values can be found in [the source code](https://github.com/khavernathy/mcmd/blob/master/src/classes.cpp). Default values will be loaded automatically for .xyz inputs, but the same naming rule applies.
+Note, the columns that can accept `default` as input must read in correct element names (from column 3), e.g. `Fe`, `FE` or `Fe1`, to load the default values for iron atoms. The hardcoded values can be found in [the source code](https://github.com/khavernathy/mcmd/blob/master/src/classes.cpp). Default values will be loaded automatically for .xyz inputs.
 
 Default values for **mass** are taken from the periodic table of elements; For **polarizability**, from van Duijnen et al. (exponential damping); For **Lennard-Jones epsilon**, from the Universal Force Field (UFF) (Rappe et al.); For **Lennard-Jones sigma**, also from UFF.
