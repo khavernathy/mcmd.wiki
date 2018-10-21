@@ -94,7 +94,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 ## Molecular Dynamics 
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
 |:-----------------------------------------------|:--------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------|
-| `integrator [rk4\|vv]` | The method for integrating Newton's equations of motion. `rk4` = Runge Kutte 4th order; `v` = basic verlet. | `v` |
+| `integrator [rk4\|vv]` | The method for integrating Newton's equations of motion. `rk4` = Runge Kutte 4th order; `vv` = Velocity verlet. | `vv` |
 | `md_corrtime [int]` | The step interval at which output is generated, averages re-calculated, etc. |`50`|
 | `md_pbc [on\|off]` | Enables periodic-boundary conditions. | `on` |
 | `md_init_vel [double]` | User defined initial velocities for movable molecules. Will randomize directions based on this magnitude in A/fs. If this is not supplied, initial velocities will be determined from temperature. | NONE |
@@ -111,6 +111,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `sorbate_dofs [int,int,...]` | Manually enter the number of degrees of freedom for each prototype movable molecule. | NONE |
 | `kspace_option [on\|off]` | Enables computation of Ewald k-space (long-range) forces in MD. | `on` |
 | `input_structure_ff [on\|off]` | Option to use the input atomic structure for equilibrium bondlength, angle and dihedral parameters. If off, MCMD defaults to UFF/UFF4MOF parameters. | `off` |
+| `thermostat [andersen\|nose-hoover]` | Chooses a thermostat for NVT MD simulation. `nose-hoover` cannot be used for uVT MD simulation. | `nose-hoover` |
 
 ## Optimizations
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
