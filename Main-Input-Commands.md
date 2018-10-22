@@ -112,6 +112,8 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `kspace_option [on\|off]` | Enables computation of Ewald k-space (long-range) forces in MD. | `on` |
 | `input_structure_ff [on\|off]` | Option to use the input atomic structure for equilibrium bondlength, angle and dihedral parameters. If off, MCMD defaults to UFF/UFF4MOF parameters. | `off` |
 | `thermostat [andersen\|nose-hoover]` | Chooses a thermostat for NVT MD simulation. `nose-hoover` cannot be used for uVT MD simulation. | `nose-hoover` |
+| `nh_q [double]` | Manually set the Nose-Hoover `Q` parameter in K fs^2. | `none` |
+| `nh_q_scale [double]` | Scale the Nose-Hoover `Q` parameter by this factor. Recommended values `0.8` - `2.0`. | `1.0` |
 
 ## Optimizations
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
