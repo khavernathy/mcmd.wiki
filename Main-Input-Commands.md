@@ -100,7 +100,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `md_init_vel [double]` | User defined initial velocities for movable molecules. Will randomize directions based on this magnitude in A/fs. If this is not supplied, initial velocities will be determined from temperature. | NONE |
 | `md_dt [double]` | The actual time step used for Molecular Dynamics, in fs. | `0.1` |
 | `md_ft [double] [string]` | The time to stop the simulation. Units can be fs, ps, ns, us, or ms. | `10000 fs` |
-| `md_mode [molecular\|atomic]` | MD mode. `molecular` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. `flexible` enables bonding parameters for movable molecules. |`molecular`|
+| `md_mode [rigid\|atomic\|flexible]` | MD mode. `rigid` keeps molecules rigid, intact, and allows them to rotate. `atomic` treats all atoms as free-moving regardless of assignment in `input_atoms` file. `flexible` enables bonding parameters for movable molecules. |`molecular`|
 | `md_rotations [on\|off]` | Enables molecular rotations in MD. |`on`|
 | `md_translations [on\|off]` | Enables molecular translations in MD. Turning this off is useful, for example, with molecular crystal simulation. |`on`|
 | `cuda [on\|off]` | Enables GPU-accelerated Molecular Dynamics (by calculating forces on GPU). Only compatible with CUDA GPUs. |`off`|
