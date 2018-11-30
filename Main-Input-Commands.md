@@ -75,7 +75,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `rotate_option [on\|off]` | Enables rigid-body molecular rotations for movable molecules in MC. | `on` |
 | `volume_change [double]` | A factor that is used to change the volume in NPT MC simulations. | `2.5` -- Frenkel's value.|
 | `vcp_factor [double]` | A factor used to calculate the probability of doing a volume change in NPT. |`1.0` -- Frenkel's value.|
-| `displace_factor [double]` | A factor (length in Angstroms) used to calculate random translations of molecules in MC simulations. |`2.5`|
+| `displace_factor [double]` | A factor (length in Angstroms) used to calculate random translations of molecules in MC simulations. |`1.0`|
 | `insert_factor [double]` | The probability of doing an insert/delete move in uVT MC simluations. | `0.5` |
 | `rotate_angle_factor [double]` | A factor used to calculate a random angle of rotation for displacement in MC simluations. |`360.0`|
 | `mc_pbc [on\|off]` | Enables periodic-boundary conditions. |`on`|
@@ -122,11 +122,11 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `bondlength [double]` | Assigns maximum distance, in Angstroms, to dynamically define bonds. | `1.5` |
 | `opt_convergence [double]` | Assigns the convergence delta-energy, in kcal/mol. | `0.00001` |
 | `opt_step_limit [int]` | Assigns maximum number of optimization steps for convergence. | `10000` |
-| `opt_bonds [on\|off]` | Includes bonded stretching for optimization calculation. | `on` |
-| `opt_angles [on\|off]` | Includes angle bending for optimization calculation. | `on` |
-| `opt_dihedrals [on\|off]` | Includes dihedral bending (torsions) for optimization calculation. | `on` |
-| `opt_LJ [on\|off]` | Includes non-bonded Lennard-Jones interactions for optimization calculation. | `on` |
-| `opt_ES [on\|off]` | Includes non-bonded electrostatic interactions for optimization calculation. | `on` |
+| `opt_bonds [on\|off]` | Includes bonded stretching for optimization/flexible MD calculation. | `on` |
+| `opt_angles [on\|off]` | Includes angle bending for optimization/flexible MD calculation. | `on` |
+| `opt_dihedrals [on\|off]` | Includes dihedral bending (torsions) for optimization/flexible MD calculation. | `on` |
+| `opt_LJ [on\|off]` | Includes non-bonded Lennard-Jones interactions for optimization/flexible MD calculation. | `on` |
+| `opt_ES [on\|off]` | Includes non-bonded electrostatic interactions for optimization/flexible MD calculation. | `on` |
 
 ## Single Point Calculations
 | **Command**                                    | **Description**                                    | **Default**                                                                                   |
