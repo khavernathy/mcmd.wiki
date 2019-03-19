@@ -21,7 +21,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `ewald_es [on\|off]` | Enables Ewald-method calculation of electrostatic energy (including long-range). | `on` |
 | `ewald_kmax [int]` | Specifies the maximum k-space vector for Ewald energy/force computation. >3 is generally good. Can be very expensive for large systems if >=5. |`7` | 
 | `polar_max_iter [int]` | Change the max number of iterations for dipole solver in polarization energy calculation. | `4` |
-| `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. (the iteration-cap is the default method). A good value is between 10e-7 and 10e-4. | NONE |
+| `dipole_precision [double]` | Turns dipole-convergence-by-dipole-precision on (instead of fixed maximum iterations). Expressed in Debye. (the iteration-cap is the default method). A good value is between 1e-7 and 1e-4. | NONE |
 | `full_A_matrix [on\|off]` | Option to enable the full Thole Polarization A matrix -- takes more (~double) memory but runs faster. | `on` |
 | `pdb_traj_option [on\|off]` | Enables PDB trajectory output in `output_traj_pdb` filename. | `off` |
 | `xyz_traj_option [on\|off]` | Option to (also) write .xyz trajectory output. | `on` |
