@@ -32,7 +32,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `dist_within [on\|off]` | Enables on-the-fly counter of atoms within a specified radius from the origin at each corrtime. | `off` |
 | `dist_within_target [string]` | Takes the (PDB input label) name of the atom to calculate for `dist_within`. | NONE |
 | `dist_within_radius [double]` | Takes the radius from the origin in which to count occurrences of selected atom. | NONE |
-| `auto_center [on\|off]` | Enables automatic centering of all atoms to the origin (0,0,0) before beginning simulation. Important to make sure atoms fit in periodic box. | `on` |
+| `auto_center [on\|x\|y\|z\|xy\|xz\|yz\|xyz\|off]` | Enables automatic centering of all atoms in the dimensions specified to the origin (0,0,0) before beginning simulation. Important to make sure atoms fit in periodic box. | `on` |
 | `temperature [double]` | Temperature in K for fixed-T simulations. | NONE |
 | `pressure [double]` | Pressure in atm for fixed-P simulations (including uVT because chemical potential is auto-generated from pressure using equations-of-state). | `1.0` |
 | `sig_override [string] [double]` | Manually changes the LJ sigma parameter for atoms by name. For multiple, issue this command in multiple lines. (Units = Angstrom) | NONE |
