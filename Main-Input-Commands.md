@@ -38,7 +38,7 @@ All of these commands would go in the mcmd input file, which would be run by, e.
 | `sig_override [string] [double]` | Manually changes the LJ sigma parameter for atoms by name. For multiple, issue this command in multiple lines. (Units = Angstrom) | NONE |
 | `eps_override [string] [double]` | Does likewise for LJ epsilon parameter. (Units = Kelvin) | NONE |
 | `charge_override [string] [double]` | Does likewise for the partial charge of this site. (Units = elementary charge) | NONE |
-| `charge_sum_check` [on\|off]` | Enables the charge sum check for system neutrality at simulation startup, to make sure Ewald summation is not computed incorrectly. | `on` |
+| `charge_sum_check [on\|off]` | Enables the charge sum check for system neutrality at simulation startup, to make sure Ewald summation is not computed incorrectly. | `on` |
 | `radial_dist [on\|off]` | Enables radial-distribution calculation, which updates every corrtime. | `off` |
 | `radial_bin_size [double]` | Specifies the bin size for g(r) in A. | `0.1` |
 | `radial_max_dist [double]` | Sets the cutoff for relevant g(r) distance calculations between atoms. | `10.0` |
