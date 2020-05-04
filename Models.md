@@ -27,6 +27,10 @@ For multi-sorbate simulation: <br />
 | kr_hogan | RD/polarizable model for Kr | 1 |
 | xe_hogan | RD/polarizable model for Xe | 1 |
 | | | |
+| **Carbon Monoxide** | | |
+| co_3site | 3-site LJ + ES model from Straub and Karplus, 1991. | 3 |
+| **Nitrogen Monoxide** | | |
+| no_3site | 3-site LJ + ES model from Meuwly et al., 2002. | 3 |
 | **Carbon Dioxide** | | |
 | co2_phast | A carbon-dioxide model developed by Cioce et al. Includes electrostatics. | 5 |
 | co2_phast* | Same but with polarization. | 5 |
