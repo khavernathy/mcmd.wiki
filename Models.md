@@ -27,6 +27,12 @@ For multi-sorbate simulation: <br />
 | kr_hogan | RD/polarizable model for Kr | 1 |
 | xe_hogan | RD/polarizable model for Xe | 1 |
 | | | |
+| **Alkali metals** | | |
+| li_ion | Lithim +1 ion. | 1 |
+| na_ion | Sodium +1 ion. | 1 |
+| k_ion | Potassium +1 ion. | 1 |
+| rb_ion | Rubidium +1 ion. | 1 |
+| | | |
 | **Carbon Monoxide** | | |
 | co_3site | 3-site LJ + ES model from Straub and Karplus, 1991. | 3 |
 | **Nitrogen Monoxide** | | |
